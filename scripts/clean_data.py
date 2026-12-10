@@ -10,6 +10,7 @@ Reads (never modified):
 Writes:
   data/charter_schools_clean.csv              the cleaned data for the map
   data/school_coordinates.csv                 where each school's coordinates came from
+  index.html                                  the cleaned data is embedded so the map opens by double-click
 
 Coordinates for each school are found in this order:
   1. data/school_coordinates.csv, if the school's address hasn't changed since the last run
@@ -30,6 +31,7 @@ RAW = ROOT / "data/raw/NYC DOE School Data.csv"
 OLD_RAW = ROOT / "data/raw/LCGMS_SchoolData_additional_geocoded_fields_added_.csv"
 OUT = ROOT / "data/charter_schools_clean.csv"
 COORDS = ROOT / "data/school_coordinates.csv"
+MAP_HTML = ROOT / "index.html"
 GEOSEARCH = "https://geosearch.planninglabs.nyc/v2/search"
 
 OUT_COLUMNS = [
@@ -183,6 +185,17 @@ def geosearch(address, borough):
     return f"{lat:.6f}", f"{lon:.6f}", label, problem
 
 
+def embed_in_map(schools):
+    """Replace the data block in index.html with the cleaned schools."""
+    html = MAP_HTML.read_text(encoding="utf-8")
+    start, end = "/* SCHOOL_DATA_START */", "/* SCHOOL_DATA_END */"
+    before, rest = html.split(start, 1)
+    _, after = rest.split(end, 1)
+    rows = ",\n".join("      " + json.dumps(s, ensure_ascii=False).replace("</", "<\\/") for s in schools)
+    block = f"{start}\n    const SCHOOLS = [\n{rows}\n    ];\n    {end}"
+    MAP_HTML.write_text(before + block + after, encoding="utf-8")
+
+
 def main():
     with open(RAW, encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))
@@ -250,6 +263,7 @@ def main():
             writer = csv.DictWriter(f, fieldnames=columns)
             writer.writeheader()
             writer.writerows(data)
+    embed_in_map(kept)
 
     print(f"Schools read:  {len(rows)}")
     print(f"Schools kept:  {len(kept)}")
@@ -263,7 +277,7 @@ def main():
         print("\nNotes:")
         for n in notes:
             print("  -", n)
-    print(f"\nWrote {OUT.relative_to(ROOT)} and {COORDS.relative_to(ROOT)}")
+    print(f"\nWrote {OUT.relative_to(ROOT)} and {COORDS.relative_to(ROOT)}, and updated the data in {MAP_HTML.name}")
 
 
 if __name__ == "__main__":
