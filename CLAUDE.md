@@ -68,12 +68,14 @@ available for future projects. Never edit it.
 ## Step 2 Build the Map
 
 Using the coordinates, build a map that plots all of the schools in the list.
+
 Support a hover state that shows the school name for desktop only. If there’s more than one school at the location, show all school names on hover and show each one in a collapsed view inside the panel.
+
 Flag any schools that you were unable to plot in the map.
 
 ## Step 3 Build the Panel
 
-### Create the desktop and mobile panel experiences. 
+Create the desktop and mobile panel experiences. 
 
 Ensure that they open when a school is tapped in the map and that they close when someone selects an X within the panel
 
@@ -88,7 +90,8 @@ If a field is missing show ‘Information not available’ in it’s place in th
 
 ## Step 4 Build the Filters
 
-## #Add a filter option for desktop and mobile as described above. 
+Add a filter option for desktop and mobile as described above. 
+
 Applying the filters should update the map to only show schools that meet the selected criteria.
 - School name search: case- and punctuation-insensitive, matches the words anywhere in the name.
 - Borough: checkboxes for the five boroughs.
@@ -105,7 +108,3 @@ This is complete when every school in the data appears on the map, the filters w
 An html file that can be opened by anyone with access to the github project
 a README 
 The cleaned CSV must live in the repo
-GitHub Pages should be turned on.
-
-# Stretch
-There may be a stretch step to find the nearest subway to the school, that will come from another data set that we’ll add at the end if we pursue this stretch goal.
