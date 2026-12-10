@@ -1,0 +1,289 @@
+school_id,school_name,address,latitude,longitude,source,matched_address
+84X491,Academic Leadership Charter School,"677 East 141 Street, Bronx, NY 10454",40.807335,-73.912731,older LCGMS file,
+84Q359,Academy of the City Charter School,"31-29 60 Street, Queens, NY 11377",40.756931,-73.902676,older LCGMS file,
+84X407,Access Bronx Charter School,"388 Willis Avenue, Bronx, NY 10454",40.812512,-73.92039,older LCGMS file,
+84K774,Achievement First Apollo Charter School,"350 Linwood Street, Brooklyn, NY 11208",40.677104,-73.883433,older LCGMS file,
+84K680,Achievement First Aspire Charter School,"475 Euclid Avenue, Brooklyn, NY 11208",40.675736,-73.871516,NYC GeoSearch,"475 EUCLID AVENUE, Brooklyn, NY, USA"
+84K626,Achievement First Brownsville Charter School,"2021 Bergen Street, Brooklyn, NY 11233",40.674103,-73.913273,older LCGMS file,
+84K538,Achievement First Bushwick Charter School,"1300 Greene Avenue, Brooklyn, NY 11237",40.697781,-73.919777,older LCGMS file,
+84K356,Achievement First Crown Heights Charter School,"790 East New York Avenue, Brooklyn, NY 11203",40.662447,-73.936382,older LCGMS file,
+84K358,Achievement First East New York Charter School,"557 Pennsylvania Avenue, Brooklyn, NY 11207",40.663673,-73.893754,older LCGMS file,
+84K508,Achievement First Endeavor Charter School,"510 Waverly Avenue, Brooklyn, NY 11238",40.682645,-73.965762,older LCGMS file,
+84Q416,Achievement First Legacy Charter School,"118-49 Montauk Street, Queens, NY 11412",40.688268,-73.763478,NYC GeoSearch,"118-49 MONTAUK STREET, St. Albans, NY, USA"
+84K788,Achievement First Linden Charter School,"800 Van Siclen Avenue, Brooklyn, NY 11207",40.66011,-73.885387,older LCGMS file,
+84K784,Achievement First North Brooklyn Preparatory Charter School,"200 Woodbine Street, Brooklyn, NY 11221",40.694018,-73.915263,older LCGMS file,
+84K876,Achievement First Voyager Charter School,"35 Starr Street, Brooklyn, NY 11221",40.70069,-73.927481,older LCGMS file,
+84X611,AECI II: NYC Charter High School for Computer Engineering and Innovation,"1000 Walton Avenue, Bronx, NY 10452",40.830434,-73.921905,NYC GeoSearch,"1000 WALTON AVENUE, Bronx, NY, USA"
+84M705,Amber Charter School East Harlem,"220 East 106 Street, Manhattan, NY 10029",40.791238,-73.943908,older LCGMS file,
+84M390,Amber Charter School Inwood,"532 West 215 Street, Manhattan, NY 10034",40.870380,-73.917644,NYC GeoSearch,"532 WEST 215 STREET, New York, NY, USA"
+84X592,Amber Charter School Kingsbridge,"3120 Corlear Avenue, Bronx, NY 10463",40.88073,-73.907294,older LCGMS file,
+84X471,American Dream Charter School,"510 East 141 Street, Bronx, NY 10454",40.80937,-73.917584,older LCGMS file,
+84M387,American Dream Charter School II,"652 West 187 Street, Manhattan, NY 10033",40.853496,-73.932828,NYC GeoSearch,"652 WEST 187 STREET, New York, NY, USA"
+84X460,Atmosphere Academy Public Charter School,"22 Marble Hill Avenue, Bronx, NY 10463",40.875161,-73.910426,older LCGMS file,
+84K782,Bedford Stuyvesant New Beginnings Charter School,"82 Lewis Avenue, Brooklyn, NY 11206",40.694679,-73.93739,older LCGMS file,
+84K966,Bedford Stuyvesant New Beginnings Charter School II,"82 Lewis Avenue, Brooklyn, NY 11206",40.694679,-73.93739,older LCGMS file,
+84K037,Beginning with Children Charter School II,"215 Heyward Street, Brooklyn, NY 11206",40.703624,-73.953146,older LCGMS file,
+84X613,Bold Charter School,"1909 Daly Avenue, Bronx, NY 10460",40.840662,-73.884888,NYC GeoSearch,"1909 DALY AVENUE, Bronx, NY, USA"
+84R076,Bridge Preparatory Charter School,"715 Ocean Terrace, Staten Island, NY 10301",40.608517,-74.102078,older LCGMS file,
+84X628,Brilla Caritas Charter School,"2336 Andrews Avenue, Bronx, NY 10468",40.861907,-73.906595,NYC GeoSearch,"2336 ANDREWS AVENUE, Bronx, NY, USA"
+84X387,Brilla College Preparatory Charter School,"413 East 144 Street, Bronx, NY 10454",40.812671,-73.919566,older LCGMS file,
+84X629,Brilla Pax Charter School,"1248 Nelson Avenue, Bronx, NY 10452",40.838750,-73.924304,NYC GeoSearch,"1248 NELSON AVENUE, Bronx, NY, USA"
+84X586,Brilla Veritas Charter School,"600 East 156 Street, Bronx, NY 10455",40.818669,-73.909368,NYC GeoSearch,"600 EAST 156 STREET, Bronx, NY, USA"
+84X419,Bronx Academy of Promise Charter School,"1349 Inwood Avenue, Bronx, NY 10452",40.839495,-73.919595,older LCGMS file,
+84X619,Bronx Arts and Science Charter School,"925 Hutchinson River Parkway, Bronx, NY 10465",40.825848,-73.836727,older LCGMS file,
+84X718,Bronx Charter School for Better Learning,"3740 Baychester Avenue, Bronx, NY 10466",40.884343,-73.840254,older LCGMS file,
+84X484,Bronx Charter School for Better Learning II,"2545 Gunther Avenue, Bronx, NY 10469",40.863735,-73.83607,older LCGMS file,
+84X255,Bronx Charter School for Excellence,"1960 Benedict Avenue, Bronx, NY 10462",40.834172,-73.859133,older LCGMS file,
+84X579,Bronx Charter School for Excellence 2,"1804 Holland Avenue, Bronx, NY 10462",40.845992,-73.864458,older LCGMS file,
+84X589,Bronx Charter School for Excellence 3,"3956 Carpenter Avenue, Bronx, NY 10466",40.888309,-73.863554,older LCGMS file,
+84X608,Bronx Charter School for Excellence 4,"4300 Murdock Avenue, Bronx, NY 10466",40.898680,-73.842252,NYC GeoSearch,"4300 MURDOCK AVENUE, Bronx, NY, USA"
+84X620,Bronx Charter School for Excellence 5,"1946 Bathgate Avenue, Bronx, NY 10457",40.847507,-73.896579,NYC GeoSearch,"1946 BATHGATE AVENUE, Bronx, NY, USA"
+84X487,Bronx Charter School for Excellence 6,"681 Kelly Street, Bronx, NY 10455",40.815429,-73.902139,older LCGMS file,
+84X465,Bronx Charter School for Excellence 7,"192 East 151 Street, Bronx, NY 10451",40.820331,-73.927419,NYC GeoSearch,"192 EAST 151 STREET, Bronx, NY, USA"
+84X630,Bronx Charter School for Excellence 8,"263 East 203 Street, Bronx, NY 10458",40.873660,-73.884320,NYC GeoSearch,"263 EAST 203 STREET, Bronx, NY, USA"
+84X648,Bronx Charter School for Excellence 9,"681 Kelly Street, Bronx, NY 10455",40.815429,-73.902139,older LCGMS file,
+84X730,Bronx Charter School for the Arts,"950 Longfellow Avenue, Bronx, NY 10474",40.82142,-73.88654,older LCGMS file,
+84X398,Bronx Community Charter School,"3170 Webster Avenue, Bronx, NY 10467",40.872447,-73.87545,older LCGMS file,
+84X389,Bronx Global Learning Institute for Girls Charter School,"750 Concourse Village West, Bronx, NY 10451",40.823174,-73.923326,older LCGMS file,
+84X703,Bronx Preparatory Charter School,"3872 Third Avenue, Bronx, NY 10457",40.83889,-73.900662,older LCGMS file,
+84K652,Brooklyn Ascend Charter School,"205 Rockaway Parkway, Brooklyn, NY 11212",40.662034,-73.921129,older LCGMS file,
+84K964,Brooklyn Ascend Charter School 6,"205 Rockaway Parkway, Brooklyn, NY 11212",40.662034,-73.921129,older LCGMS file,
+84K701,Brooklyn Charter School,"545 Willoughby Avenue, Brooklyn, NY 11206",40.69407,-73.94756,older LCGMS file,
+84K791,Brooklyn Dreams Charter School,"259 Parkville Avenue, Brooklyn, NY 11230",40.631733,-73.969686,older LCGMS file,
+84K892,Brooklyn Emerging Leaders Academy Charter School,"125 Stuyvesant Avenue, Brooklyn, NY 11221",40.691274,-73.933697,older LCGMS file,
+84K731,Brooklyn Excelsior Charter School,"856 Quincy Street, Brooklyn, NY 11221",40.689842,-73.925506,older LCGMS file,
+84K803,Brooklyn Laboratory Charter School,"77 Sands Street, Brooklyn, NY 11226",40.700452,-73.987407,NYC GeoSearch,"77 SANDS STREET, Brooklyn, NY, USA"
+84K766,Brooklyn Prospect Charter School Bed-Stuy Clinton Hill Campus,"272 Macon Street, Brooklyn, NY 11216",40.681842,-73.939677,NYC GeoSearch,"272 MACON STREET, Brooklyn, NY, USA"
+84K879,Brooklyn Prospect Charter School Downtown Campus,"80 Willoughby Street, Brooklyn, NY 11201",40.691955,-73.985514,NYC GeoSearch,"80 WILLOUGHBY STREET, Brooklyn, NY, USA"
+84K928,Brooklyn Prospect Charter School Sunset Yards Campus,"341 39 Street, Brooklyn, NY 11232",40.653426,-74.007010,NYC GeoSearch,"341 39 STREET, Brooklyn, NY, USA"
+84K707,Brooklyn Prospect Charter School Windsor Terrace Campus,"3002 Fort Hamilton Parkway, Brooklyn, NY 11218",40.648404,-73.978508,older LCGMS file,
+84K937,Brooklyn RISE Charter School,"9 Hanover Place, Brooklyn, NY 11201",40.688913,-73.982133,NYC GeoSearch,"9 HANOVER PLACE, Brooklyn, NY, USA"
+84K740,Brooklyn Scholars Charter School,"2635 Linden Boulevard, Brooklyn, NY 11208",40.668838,-73.86719,older LCGMS file,
+84K758,Brooklyn Urban Garden Charter School,"500 19 Street, Brooklyn, NY 11215",40.656944,-73.983115,older LCGMS file,
+84M522,Broome Street Academy Charter High School,"522 Broome Street, Manhattan, NY 10013",40.723980,-74.003775,NYC GeoSearch,"522 BROOME STREET, New York, NY, USA"
+84K737,Brownsville Ascend Charter School,"1501 Pitkin Avenue, Brooklyn, NY 11212",40.6686,-73.918122,older LCGMS file,
+84K710,Brownsville Collegiate Charter School,"140 Montrose Avenue, Brooklyn, NY 11206",40.706981,-73.943785,NYC GeoSearch,"140 MONTROSE AVENUE, Brooklyn, NY, USA"
+84K793,Bushwick Ascend Charter School,"751 Knickerbocker Avenue, Brooklyn, NY 11221",40.693557,-73.909105,older LCGMS file,
+84K759,Canarsie Ascend Charter School,"9719 Flatlands Avenue, Brooklyn, NY 11236",40.643826,-73.90043,older LCGMS file,
+84X627,Capital Preparatory Bronx Charter School,"755 Co-op City Boulevard, Bronx, NY 10475",40.880221,-73.826964,NYC GeoSearch,"755 CO-OP CITY BOULEVARD, Bronx, NY, USA"
+84M204,Capital Preparatory Harlem Charter School,"2041 Madison Avenue, Manhattan, NY 10035",40.808420,-73.938330,NYC GeoSearch,"2041 MADISON AVENUE, New York, NY, USA"
+84X599,Cardinal McCloskey Community Charter School,"685 East 182 Street, Bronx, NY 10457",40.851393,-73.887055,NYC GeoSearch,"685 EAST 182 STREET, Bronx, NY, USA"
+84K790,Central Brooklyn Ascend Charter School,"465 East 29 Street, Brooklyn, NY 11210",40.639271,-73.9493,older LCGMS file,
+84Q083,Central Queens Academy Charter School,"88-14 Justice Avenue, Queens, NY 11373",40.736629,-73.875276,NYC GeoSearch,"88-14 JUSTICE AVENUE, Elmhurst, NY, USA"
+84Q423,Central Queens Academy Charter School II,"88-14 Justice Avenue, Queens, NY 11373",40.736629,-73.875276,NYC GeoSearch,"88-14 JUSTICE AVENUE, Elmhurst, NY, USA"
+84Q340,Challenge Preparatory Charter School,"710 Hartman Lane, Queens, NY 11691",40.599891,-73.763987,older LCGMS file,
+84X429,Charter High School for Law and Social Justice,"1960 University Avenue, Bronx, NY 10453",40.853175,-73.912682,older LCGMS file,
+84X124,Children's Aid College Preparatory Charter School,"1919 Prospect Avenue, Bronx, NY 10457",40.843546,-73.889755,older LCGMS file,
+84X554,Choice Charter School,"423 East 138 Street, Bronx, NY 10454",40.808695,-73.921887,older LCGMS file,
+84K807,Collegiate Academy for Mathematics and Personal Awareness Charter School,"1962-84 Linden Boulevard, Brooklyn, NY 11207",40.658973,-73.889674,older LCGMS file,
+84K702,Community Partnership Charter School,"241 Emerson Place, Brooklyn, NY 11205",40.690202,-73.961478,older LCGMS file,
+84K536,Community Roots Charter School,"51 Saint Edwards Street, Brooklyn, NY 11205",40.695633,-73.978215,older LCGMS file,
+84K789,Compass Charter School,"300 Adelphi Street, Brooklyn, NY 11205",40.688811,-73.971009,older LCGMS file,
+84K744,Coney Island Preparatory Public Charter School,"501 West Avenue, Brooklyn, NY 11224",40.5825,-73.973122,older LCGMS file,
+84X612,Creo College Preparatory Charter School,"524 Courtlandt Avenue, Bronx, NY 10451",40.816153,-73.919431,NYC GeoSearch,"524 COURTLANDT AVENUE, Bronx, NY, USA"
+84K792,Cultural Arts Academy Charter School At Spring Creek,"1400 Linden Boulevard, Brooklyn, NY 11212",40.654512,-73.90834,older LCGMS file,
+84K910,Cypress Hills Ascend Charter School,"396 Grant Avenue, Brooklyn, NY 11208",40.681204,-73.867073,NYC GeoSearch,"396 GRANT AVENUE, Brooklyn, NY, USA"
+84M350,Democracy Preparatory Charter School,"2230 5 Avenue, Manhattan, NY 10037",40.813184,-73.937322,older LCGMS file,
+84X649,Democracy Preparatory Endurance Charter School,"1000 Westchester Avenue, Bronx, NY 10459",40.823540,-73.893400,NYC GeoSearch,"1000 WESTCHESTER AVENUE, Bronx, NY, USA"
+84M481,Democracy Preparatory Harlem Charter School,"207 West 133 Street, Manhattan, NY 10030",40.814258,-73.945214,older LCGMS file,
+84X482,Dr. Richard Izquierdo Health and Science Charter School,"800 Home Street, Bronx, NY 10456",40.827743,-73.900105,older LCGMS file,
+84M382,DREAM Charter School East Harlem,"1991 Second Avenue, Manhattan, NY 10029",40.788221,-73.944214,older LCGMS file,
+84X639,Dream Charter School Highbridge,"1166-1182 River Avenue, Bronx, NY 10452",40.834720,-73.921510,NYC GeoSearch,"1182 RIVER AVENUE, Bronx, NY, USA"
+84X614,Dream Charter School Mott Haven,"20 Bruckner Boulevard, Bronx, NY 10454",40.807040,-73.929072,NYC GeoSearch,"20 BRUCKNER BOULEVARD, Bronx, NY, USA"
+84X635,Earl Monroe New Renaissance Basketball Charter School,"647 Elton Avenue, Bronx, NY 10455",40.818340,-73.915270,NYC GeoSearch,"647 ELTON AVENUE, Bronx, NY, USA"
+84R070,Early College Charter School,"1441 South Avenue, Staten Island, NY 10314",40.604468,-74.180690,NYC GeoSearch,"1441 SOUTH AVENUE, Staten Island, NY, USA"
+84K929,East Brooklyn Ascend Charter School,"260 Shepherd Avenue, Brooklyn, NY 11208",40.678193,-73.882048,NYC GeoSearch,"260 SHEPHERD AVENUE, Brooklyn, NY, USA"
+84K934,East Flatbush Ascend Charter School,"870 Albany Avenue, Brooklyn, NY 11203",40.652573,-73.939621,NYC GeoSearch,"870 ALBANY AVENUE, Brooklyn, NY, USA"
+84M518,East Harlem Scholars Academy Charter School,"2017 1 Avenue, Manhattan, NY 10029",40.788420,-73.941800,NYC GeoSearch,"2017 1 AVENUE, New York, NY, USA"
+84M168,East Harlem Scholars Academy Charter School II,"2050 Second Avenue, Manhattan, NY 10029",40.790263,-73.942688,older LCGMS file,
+84K911,Edmund W. Gordon Brooklyn Laboratory Charter School,"77 Sands Street, Brooklyn, NY 11226",40.700452,-73.987407,NYC GeoSearch,"77 SANDS STREET, Brooklyn, NY, USA"
+84Q385,Elm Community Charter School,"79-17 51 Avenue, Queens, NY 11373",40.737200,-73.884062,NYC GeoSearch,"79-12 51 AVENUE, Elmhurst, NY, USA"
+84K406,"EMBER Charter School for Mindful Education, Innovation and Transformation","500 Macon Street, Brooklyn, NY 11233",40.683241,-73.930813,older LCGMS file,
+84X606,Emblaze Academy Charter School,"1164 Garrison Avenue, Bronx, NY 10474",40.820153,-73.888152,NYC GeoSearch,"1164 GARRISON AVENUE, Bronx, NY, USA"
+84K704,Explore Charter School,"655 Parkside Avenue, Brooklyn, NY 11226",40.656183,-73.951583,older LCGMS file,
+84K742,Explore Empower Charter School,"188 Rochester Avenue, Brooklyn, NY 11213",40.672762,-73.927973,older LCGMS file,
+84K379,Explore Excel Charter School,"1077 Remsen Avenue, Brooklyn, NY 11236",40.642792,-73.908806,older LCGMS file,
+84X705,Family Life Academy Charter School,"14 West 170 Street, Bronx, NY 10452",40.840421,-73.918293,older LCGMS file,
+84X233,Family Life Academy Charter School II,"296 East 140 Street, Bronx, NY 10454",40.811725,-73.925073,older LCGMS file,
+84X472,Family Life Academy Charter School III,"370 Gerard Avenue, Bronx, NY 10451",40.816218,-73.930281,older LCGMS file,
+84X640,Family Life Academy Charter Schools High School,"1401 Inwood Avenue, Bronx, NY 10452",40.840970,-73.919240,NYC GeoSearch,"1401 INWOOD AVENUE, Bronx, NY, USA"
+84K933,Flatbush Ascend Charter School,"123 Linden Boulevard, Brooklyn, NY 11226",40.652714,-73.954305,NYC GeoSearch,"123 LINDEN BOULEVARD, Brooklyn, NY, USA"
+84Q380,Forte Preparatory Academy Charter School,"51-35 Reeder Street, Queens, NY 11373",40.737415,-73.877854,NYC GeoSearch,"51-35 REEDER STREET, Elmhurst, NY, USA"
+84M861,Future Leaders Institute Charter School,"134 West 122 Street, Manhattan, NY 10027",40.8063,-73.948013,older LCGMS file,
+84M085,Global Community Charter School,"2350 5 Avenue, Manhattan, NY 10037",40.816748,-73.93475,older LCGMS file,
+84X165,Grand Concourse Academy Charter School,"625 Bolton Avenue, Bronx, NY 10473",40.818509,-73.858738,NYC GeoSearch,"625 BOLTON AVENUE, Bronx, NY, USA"
+84M202,Great Oaks Kathleen Sherry Charter School,"240 Bleecker Street, Manhattan, NY 10014",40.730578,-74.002906,NYC GeoSearch,"240 BLEECKER STREET, New York, NY, USA"
+84Q321,Growing Up Green Charter School,"39-27 28 Street, Queens, NY 11101",40.753121,-73.935706,NYC GeoSearch,"39-27 28 STREET, Long Island City, NY, USA"
+84Q372,Growing Up Green Charter School II,"84-35 152 Street, Queens, NY 11432",40.713072,-73.807973,older LCGMS file,
+84M284,Harlem Children's Zone Promise Academy Charter School,"245 West 129 Street, Manhattan, NY 10027",40.811874,-73.947315,older LCGMS file,
+84M341,Harlem Children's Zone Promise Academy II Charter School,"35 East 125 Street, Manhattan, NY 10035",40.806211,-73.941014,NYC GeoSearch,"35 EAST 125 STREET, New York, NY, USA"
+84M329,Harlem Link Charter School,"21 West 111 Street, Manhattan, NY 10026",40.797874,-73.949699,older LCGMS file,
+84M708,Harlem Prep Charter School,"240 East 123 Street, Manhattan, NY 10035",40.801647,-73.935017,older LCGMS file,
+84M335,Harlem Village Academy East Charter School,"2351 First Avenue, Manhattan, NY 10035",40.798884,-73.933319,older LCGMS file,
+84M709,Harlem Village Academy North Charter School,"244 West 144 Street, Manhattan, NY 10030",40.821535,-73.940941,older LCGMS file,
+84M380,Harlem Village Academy West Charter School,"74 West 124 Street, Manhattan, NY 10027",40.806696,-73.945604,NYC GeoSearch,"74 WEST 124 STREET, New York, NY, USA"
+84X652,Haven Charter High School,"1529 Williamsbridge Road, Bronx, NY 10461",40.845094,-73.847319,NYC GeoSearch,"1529 WILLIAMSBRIDGE ROAD, Bronx, NY, USA"
+84K746,Hebrew Language Academy Charter School,"2186 Mill Avenue, Brooklyn, NY 11234",40.613881,-73.912167,older LCGMS file,
+84K895,Hebrew Language Academy Charter School 2,"2286 Cropsey Avenue, Brooklyn, NY 11214",40.595289,-73.997111,NYC GeoSearch,"2286 CROPSEY AVENUE, Brooklyn, NY, USA"
+84K362,Hellenic Classical Charter School,"646 Fifth Avenue, Brooklyn, NY 11215",40.662646,-73.992085,older LCGMS file,
+84R077,Hellenic Classical Charter School - Staten Island,"1641 Richmond Avenue, Staten Island, NY 10314",40.608027,-74.161784,NYC GeoSearch,"1641 RICHMOND AVENUE, Staten Island, NY, USA"
+84K769,Hyde Leadership Charter School - Brooklyn,"330 Alabama Avenue, Brooklyn, NY 11207",40.668167,-73.897835,older LCGMS file,
+84X717,Icahn Charter School 1,"1506 Brook Avenue, Bronx, NY 10457",40.838350,-73.904882,NYC GeoSearch,"1506 BROOK AVENUE, Bronx, NY, USA"
+84X378,Icahn Charter School 2,"1640 Bronxdale Avenue, Bronx, NY 10462",40.84473,-73.858207,older LCGMS file,
+84X422,Icahn Charter School 3,"1500 Pelham Parkway South, Bronx, NY 10461",40.857026,-73.843125,older LCGMS file,
+84X496,Icahn Charter School 4,"1500 Pelham Parkway South, Bronx, NY 10461",40.857026,-73.843125,older LCGMS file,
+84X538,Icahn Charter School 5,"1500 Pelham Parkway South, Bronx, NY 10461",40.857026,-73.843125,older LCGMS file,
+84X133,Icahn Charter School 6,"1701 Fulton Avenue, Bronx, NY 10457",40.840891,-73.898166,older LCGMS file,
+84X362,Icahn Charter School 7,"1535 Story Avenue, Bronx, NY 10473",40.821776,-73.876918,older LCGMS file,
+84K785,Imagine Me Leadership Charter School,"39 Truxton Street, Brooklyn, NY 11233",40.678650,-73.907770,NYC GeoSearch,"39 TRUXTON STREET, Brooklyn, NY, USA"
+84M433,Innovation Charter High School,"410 East 100 Street, Manhattan, NY 10029",40.785671,-73.942548,older LCGMS file,
+84X347,International Leadership Charter High School,"3511 Bainbridge Avenue, Bronx, NY 10467",40.881716,-73.878609,NYC GeoSearch,"3511 BAINBRIDGE AVENUE, Bronx, NY, USA"
+84M478,Inwood Academy for Leadership Charter School,"3896 10 Avenue, Manhattan, NY 10034",40.865460,-73.918612,NYC GeoSearch,"3896 10 AVENUE, New York, NY, USA"
+84K927,Ivy Hill Preparatory Charter School,"475 East 57 Street, Brooklyn, NY 11203",40.643889,-73.922732,older LCGMS file,
+84M707,John V. Lindsay Wildcat Academy Charter School,"17 Battery Place, Manhattan, NY 10004",40.704884,-74.015927,older LCGMS file,
+84R067,John W. Lavelle Preparatory Charter School,"1441 South Avenue, Staten Island, NY 10314",40.604468,-74.180690,NYC GeoSearch,"1441 SOUTH AVENUE, Staten Island, NY, USA"
+84X704,KIPP Academy Charter School,"250 East 156 Street, Bronx, NY 10451",40.82316,-73.921631,older LCGMS file,
+84K357,KIPP Always Mentally Prepared Charter School,"1224 Park Place, Brooklyn, NY 11213",40.672713,-73.936924,older LCGMS file,
+84M389,KIPP Beyond Charter School,"535 West 121 Street, Manhattan, NY 10027",40.811106,-73.960756,NYC GeoSearch,"535 WEST 121 STREET, New York, NY, USA"
+84X616,KIPP Bronx Charter School II,"2720 Jerome Avenue, Bronx, NY 10468",40.868560,-73.896090,NYC GeoSearch,"2720 JEROME AVENUE, Bronx, NY, USA"
+84X617,KIPP Bronx Charter School III,"201 East 144 Street, Bronx, NY 10451",40.816397,-73.925684,NYC GeoSearch,"201 EAST 144 STREET, Bronx, NY, USA"
+84X598,KIPP Freedom Charter School,"1825 Prospect Avenue, Bronx, NY 10457",40.842084,-73.891116,older LCGMS file,
+84M336,KIPP Infinity Charter School,"625 West 133 Street, Manhattan, NY 10027",40.819572,-73.957823,older LCGMS file,
+84M068,KIPP NYC Washington Heights Academy Charter School,"21 Jumel Place, Manhattan, NY 10032",40.839305,-73.936159,older LCGMS file,
+84M726,KIPP S.T.A.R. College Preparatory Charter School,"625 West 133 Street, Manhattan, NY 10027",40.819572,-73.957823,older LCGMS file,
+84K978,Kwenda Collegiate Girls Charter School,"2520 Church Avenue, Brooklyn, NY 11226",40.650361,-73.953977,NYC GeoSearch,"2520 CHURCH AVENUE, Brooklyn, NY, USA"
+84K649,La Cima Charter School,"800 Gates Avenue, Brooklyn, NY 11221",40.68832,-73.932275,older LCGMS file,
+84K956,Lamad Academy Charter School,"1060 Clarkson Avenue, Brooklyn, NY 11212",40.659288,-73.922919,older LCGMS file,
+84K360,Launch Expeditionary Learning Charter School,"1580 Dean Street, Brooklyn, NY 11213",40.676094,-73.935688,older LCGMS file,
+84X345,Leaders In Our Neighborhood Charter School,"730 Bryant Avenue, Bronx, NY 10474",40.815477,-73.88577,older LCGMS file,
+84K930,LEEP Dual Language Academy Charter School,"5323 5 Avenue, Brooklyn, NY 11220",40.642845,-74.012175,NYC GeoSearch,"5323 5 AVENUE, Brooklyn, NY, USA"
+84X585,Legacy College Preparatory Charter School,"416 Willis Avenue, Bronx, NY 10454",40.813069,-73.919978,older LCGMS file,
+84M320,Manhattan Charter School,"100 Attorney Street, Manhattan, NY 10002",40.718383,-73.984452,older LCGMS file,
+84K733,"Math, Engineering, and Science Academy Charter High School","231 Palmetto Street, Brooklyn, NY 11221",40.695362,-73.915142,older LCGMS file,
+84K970,"Math, Engineering, and Science Academy Charter High School 2","1222 63 Street, Brooklyn, NY 11219",40.627798,-74.001891,NYC GeoSearch,"1222 63 STREET, Brooklyn, NY, USA"
+84Q704,Merrick Academy - Queens Public Charter School,"221-06 Merrick Boulevard, Queens, NY 11413",40.678250,-73.747970,NYC GeoSearch,"221-06 MERRICK BOULEVARD, Laurelton, NY, USA"
+84Q298,Middle Village Preparatory Charter School,"68-02 Metropolitan Avenue, Queens, NY 11379",40.712264,-73.888475,older LCGMS file,
+84X177,Mott Hall Charter School,"1260 Franklin Avenue, Bronx, NY 10456",40.830995,-73.902705,older LCGMS file,
+84X394,Mott Haven Charter School,"170 Brown Place, Bronx, NY 10454",40.806381,-73.921149,older LCGMS file,
+84M100,Neighborhood Charter School of Harlem,"691 St Nicholas Avenue, Manhattan, NY 10030",40.823664,-73.945366,NYC GeoSearch,"691 SAINT NICHOLAS' AVENUE, New York, NY, USA"
+84X623,Neighborhood Charter School: Bronx,"411 Wales Avenue, Bronx, NY 10454",40.808915,-73.909049,NYC GeoSearch,"411 WALES AVENUE, Bronx, NY, USA"
+84K736,New American Academy Charter School,"9301 Avenue B, Brooklyn, NY 11236",40.651022,-73.91402,older LCGMS file,
+84K486,New Dawn Charter High School,"242 Hoyt Street, Brooklyn, NY 11217",40.682902,-73.99029,older LCGMS file,
+84Q388,New Dawn Charter High School II,"89-25 161 Street, Queens, NY 11432",40.705857,-73.799328,NYC GeoSearch,"89-25 161 STREET, Jamaica, NY, USA"
+84M353,New Heights Academy Charter School,"1818 Amsterdam Avenue, Manhattan, NY 10031",40.828498,-73.945239,older LCGMS file,
+84R012,New Ventures Charter School,"1441 South Avenue, Staten Island, NY 10314",40.604468,-74.180690,NYC GeoSearch,"1441 SOUTH AVENUE, Staten Island, NY, USA"
+84R073,New World Preparatory Charter School,"285 Clove Road, Staten Island, NY 10310",40.633104,-74.125389,NYC GeoSearch,"285 CLOVE ROAD, Staten Island, NY, USA"
+84M263,New York City Charter School of the Arts,"241 Water Street, Manhattan, NY 10038",40.707810,-74.002461,NYC GeoSearch,"241 WATER STREET, New York, NY, USA"
+84M483,New York French-American Charter School,"311 West 120 Street, Manhattan, NY 10027",40.80726,-73.954135,older LCGMS file,
+84K693,Northside Charter High School,"424 Leonard Street, Brooklyn, NY 11222",40.719819,-73.948625,older LCGMS file,
+84X461,Nuasin Next Generation Charter School,"180 West 165 Street, Bronx, NY 10452",40.834591,-73.929796,older LCGMS file,
+84X587,NYC Autism Charter School Bronx,"1180 Tinton Avenue, Bronx, NY 10456",40.828419,-73.900721,older LCGMS file,
+84M337,NYC Autism Charter School East Harlem,"433 East 100 Street, Manhattan, NY 10029",40.785258,-73.941526,older LCGMS file,
+84X395,"NYC Charter High School for Architecture, Engineering and Construction Industries (AECI)","838 Brook Avenue, Bronx, NY 10451",40.822015,-73.910877,older LCGMS file,
+84M279,Opportunity Charter School,"240 West 113 Street, Manhattan, NY 10026",40.801689,-73.954908,older LCGMS file,
+84Q706,Our World Neighborhood Charter School,"36-12 35 Avenue, Queens, NY 11106",40.75616,-73.92432,older LCGMS file,
+84Q386,Our World Neighborhood Charter School 2,"135-25 79 Street, Queens, NY 11414",40.671256,-73.855880,NYC GeoSearch,"135-25 79 STREET, Howard Beach, NY, USA"
+84Q418,Our World Neighborhood Charter School 3,"108-68 Roosevelt Avenue, Queens, NY 11368",40.751282,-73.856133,NYC GeoSearch,"108-68 ROOSEVELT AVENUE, South Corona, NY, USA"
+84K651,PAVE Academy Charter School,"732 Henry Street, Brooklyn, NY 11231",40.675928,-74.003371,older LCGMS file,
+84Q170,Peninsula Preparatory Academy Charter School,"611 Beach 19 Street, Queens, NY 11691",40.600664,-73.752036,older LCGMS file,
+84X185,Pharos Academy Charter School,"1001 Intervale Avenue, Bronx, NY 10459",40.823135,-73.896878,older LCGMS file,
+84Q705,Renaissance Charter School,"35-59 81 Street, Queens, NY 11372",40.751311,-73.885533,older LCGMS file,
+84Q414,Renaissance Charter School 2,"45-20 83 Street, Queens, NY 11373",40.740860,-73.882085,NYC GeoSearch,"45-20 83 STREET, Elmhurst, NY, USA"
+84R083,Richmond Preparatory Charter School,"2245 Richmond Avenue, Staten Island, NY 10314",40.592276,-74.162520,NYC GeoSearch,"2245 RICHMOND AVENUE, Staten Island, NY, USA"
+84Q341,Riverton Street Charter School,"118-34 Riverton Street, Queens, NY 11412",40.689465,-73.763043,older LCGMS file,
+84Q342,Rochdale Early Advantage Charter School,"122-05 Smith Street, Queens, NY 11434",40.680008,-73.778612,older LCGMS file,
+84X486,Rosalyn Yalow Charter School,"650 Grand Concourse, Bronx, NY 10451",40.820506,-73.925489,NYC GeoSearch,"650 GRAND CONCOURSE, Bronx, NY, USA"
+84M295,School in the Square Public Charter School,"120 Wadsworth Avenue, Manhattan, NY 10033",40.848617,-73.935871,older LCGMS file,
+84M702,Sisulu-Walker Charter School of Harlem,"71-111 Convent Avenue, Manhattan, NY 10027",40.815458,-73.952908,older LCGMS file,
+84X309,South Bronx Charter School for International Cultures and the Arts,"164 Bruckner Boulevard, Bronx, NY 10454",40.803044,-73.918036,older LCGMS file,
+84X346,South Bronx Classical Charter School,"977 Fox Street, Bronx, NY 10459",40.822443,-73.893902,older LCGMS file,
+84X364,South Bronx Classical Charter School II,"333 East 135 Street, Bronx, NY 10454",40.808034,-73.926204,older LCGMS file,
+84X489,South Bronx Classical Charter School III,"3458 Third Avenue, Bronx, NY 10456",40.829518,-73.906195,NYC GeoSearch,"3458 THIRD AVENUE, Bronx, NY, USA"
+84X588,South Bronx Classical Charter School IV,"757 Concourse Village West, Bronx, NY 10451",40.823917,-73.923246,NYC GeoSearch,"757 CONCOURSE VLGE WEST, Bronx, NY, USA"
+84X653,South Bronx Classical Charter School V,"3880 Sedgwick Avenue, Bronx, NY 10463",40.882547,-73.893714,NYC GeoSearch,"3880 SEDGWICK AVENUE, Bronx, NY, USA"
+84X581,South Bronx Community Charter High School,"1110 Washington Avenue, Bronx, NY 10456",40.828740,-73.907890,NYC GeoSearch,"1110 WASHINGTON AVENUE, Bronx, NY, USA"
+84X492,South Bronx Early College Academy Charter School,"766 Westchester Avenue, Bronx, NY 10455",40.818225,-73.904602,older LCGMS file,
+84M388,St. HOPE Leadership Academy Charter School,"222 West 134 Street, Manhattan, NY 10030",40.815016,-73.945123,older LCGMS file,
+84R088,Staten Island Hebrew Public Charter School,"829 Father Capodanno Boulevard, Staten Island, NY 10305",40.575880,-74.083340,NYC GeoSearch,"829 FATHER CAPODANNO BOULEVARD, Staten Island, NY, USA"
+84X497,Storefront Academy Charter School,"609 Jackson Avenue, Bronx, NY 10455",40.814962,-73.908777,NYC GeoSearch,"609 JACKSON AVENUE, Bronx, NY, USA"
+84M383,Storefront Academy Harlem Charter School,"439 East 115 Street, Manhattan, NY 10029",40.794927,-73.934370,NYC GeoSearch,"439 EAST 115 STREET, New York, NY, USA"
+84X637,Strive Charter School,"604 East 139 Street, Bronx, NY 10454",40.806569,-73.915377,NYC GeoSearch,"604 EAST 139 STREET, Bronx, NY, USA"
+84K367,Success Academy Charter School - Bed Stuy 1,"70 Tompkins Avenue, Brooklyn, NY 11206",40.697152,-73.946641,older LCGMS file,
+84K125,Success Academy Charter School - Bed Stuy 2,"92-53 Springfield Boulevard, Queens, NY 11428",40.723399,-73.736907,NYC GeoSearch,"92-53 SPRINGFIELD BOULEVARD, Queens Village, NY, USA"
+84K883,Success Academy Charter School - Bed Stuy 3,"787 Lafayette Avenue, Brooklyn, NY 11221",40.691037,-73.941342,older LCGMS file,
+84K772,Success Academy Charter School - Bensonhurst,"99 Avenue P, Brooklyn, NY 11204",40.60754,-73.984661,older LCGMS file,
+84K781,Success Academy Charter School - Bergen Beach,"1420 East 68 Street, Brooklyn, NY 11234",40.621224,-73.91287,older LCGMS file,
+84X493,Success Academy Charter School - Bronx 1,"339 Morris Avenue, Bronx, NY 10451",40.813641,-73.925313,older LCGMS file,
+84X494,Success Academy Charter School - Bronx 2,"450 Saint Paul's Place, Bronx, NY 10456",40.836404,-73.905014,older LCGMS file,
+84X380,Success Academy Charter School - Bronx 3,"1000 Teller Avenue, Bronx, NY 10456",40.827941,-73.914374,older LCGMS file,
+84X464,Success Academy Charter School - Bronx 4,"885 Bolton Avenue, Bronx, NY 10473",40.823526,-73.859662,older LCGMS file,
+84K882,Success Academy Charter School - Bushwick,"139 Menahan Street, Brooklyn, NY 11221",40.695717,-73.919473,older LCGMS file,
+84K129,Success Academy Charter School - Cobble Hill,"284 Baltic Street, Brooklyn, NY 11201",40.685419,-73.993351,older LCGMS file,
+84K741,Success Academy Charter School - Crown Heights,"330 Crown Street, Brooklyn, NY 11225",40.666181,-73.949013,older LCGMS file,
+84Q375,Success Academy Charter School - Far Rockaway,"10-45 Nameoke Street, Queens, NY 11691",40.603622,-73.749097,older LCGMS file,
+84K886,Success Academy Charter School - Flatbush,"15 Snyder Avenue, Brooklyn, NY 11226",40.648568,-73.957639,older LCGMS file,
+84M351,Success Academy Charter School - Harlem 1,"34 West 118 Street, Manhattan, NY 10026",40.80247,-73.946716,older LCGMS file,
+84M384,Success Academy Charter School - Harlem 2,"144-176 East 128 Street, Manhattan, NY 10035",40.805953,-73.935179,older LCGMS file,
+84M385,Success Academy Charter School - Harlem 3,"410 East 100 Street, Manhattan, NY 10029",40.785671,-73.942548,older LCGMS file,
+84M386,Success Academy Charter School - Harlem 4,"240 West 113 Street, Manhattan, NY 10026",40.801689,-73.954908,older LCGMS file,
+84M482,Success Academy Charter School - Harlem 5,"301 West 140 Street, Manhattan, NY 10030",40.819767,-73.944433,older LCGMS file,
+84M170,Success Academy Charter School - Hell's Kitchen,"439 West 49 Street, Manhattan, NY 10019",40.76337,-73.990593,older LCGMS file,
+84M358,Success Academy Charter School - Hudson Yards,"500 West 41 Street, Manhattan, NY 10036",40.759034,-73.996098,older LCGMS file,
+84X780,Success Academy Charter School - Norwood,"268 East 207 Street, Bronx, NY 10467",40.875360,-73.877524,NYC GeoSearch,"268 EAST 207 STREET, Bronx, NY, USA"
+84X647,Success Academy Charter School - NYC 12,"2169 Blackrock Avenue, Bronx, NY 10472",40.829482,-73.850984,NYC GeoSearch,"2169 BLACKROCK AVENUE, Bronx, NY, USA"
+84Q422,Success Academy Charter School - NYC 14,"158-10 101 Street, Queens, NY 11414",40.661348,-73.833086,NYC GeoSearch,"158-10 101 STREET, Howard Beach, NY, USA"
+84X645,Success Academy Charter School - NYC 5,"760 East Gun Hill Road, Bronx, NY 10467",40.876078,-73.863806,NYC GeoSearch,"760 EAST GUN HILL ROAD, Bronx, NY, USA"
+84X646,Success Academy Charter School - NYC 6,"760 East Gun Hill Road, Bronx, NY 10467",40.876078,-73.863806,NYC GeoSearch,"760 EAST GUN HILL ROAD, Bronx, NY, USA"
+84X886,Success Academy Charter School - NYC 7,"124 Eames Place, Bronx, NY 10468",40.869296,-73.901525,older LCGMS file,
+84K756,Success Academy Charter School - Prospect Heights,"760 Prospect Place, Brooklyn, NY 11216",40.67438,-73.951443,older LCGMS file,
+84Q337,Success Academy Charter School - Rosedale,"147-65 249 Street, Queens, NY 11422",40.655803,-73.738792,older LCGMS file,
+84K752,Success Academy Charter School - Sheepshead Bay,"3000 Avenue X, Brooklyn, NY 11235",40.594124,-73.937696,older LCGMS file,
+84Q374,Success Academy Charter School - South Jamaica,"120-27 141 Street, Queens, NY 11436",40.675938,-73.800076,older LCGMS file,
+84Q339,Success Academy Charter School - Springfield Gardens - New York 6,"132-55 Ridgedale Street, Queens, NY 11413",40.68173,-73.753429,older LCGMS file,
+84M174,Success Academy Charter School - Union Square,"40 Irving Place, Manhattan, NY 10003",40.735494,-73.987659,older LCGMS file,
+84M523,Success Academy Charter School - Upper West,"145 West 84 Street, Manhattan, NY 10024",40.785803,-73.974614,older LCGMS file,
+84M265,Success Academy Charter School - Washington Heights,"701 Fort Washington Avenue, Manhattan, NY 10040",40.857801,-73.9351,older LCGMS file,
+84K182,Success Academy Charter School - Williamsburg,"183 South 3 Street, Brooklyn, NY 11211",40.711704,-73.960275,older LCGMS file,
+84X638,Success Academy Charter School – Bronx 5 Upper,"101 East 150 Street, Bronx, NY 10451",40.820860,-73.929010,NYC GeoSearch,"101 EAST 150 STREET, Bronx, NY, USA"
+84Q518,Success Academy Charter School – NYC 17,"58-25 Catalpa Avenue, Queens, NY 11385",40.702115,-73.902328,NYC GeoSearch,"58-25 CATALPA AVENUE, Ridgewood, NY, USA"
+84K730,Summit Academy Charter School,"27 Huntington Street, Brooklyn, NY 11231",40.677564,-74.005166,older LCGMS file,
+84X488,The Equality Charter School,"4140 Hutchinson River Parkway East, Bronx, NY 10475",40.864145,-73.823639,NYC GeoSearch,"4140 HUTCHINSON RIVER PARKWAY EAST, Bronx, NY, USA"
+84M430,The Equity Project Charter School,"153 Sherman Avenue, Manhattan, NY 10034",40.864300,-73.922980,NYC GeoSearch,"153 SHERMAN AVENUE, New York, NY, USA"
+84K648,Uncommon Bed-Stuy East Charter School NYC,"800 Gates Avenue, Brooklyn, NY 11221",40.68832,-73.932275,older LCGMS file,
+84K517,Uncommon Bed-Stuy West Charter School NYC,"141 Macon Street, Brooklyn, NY 11216",40.681572,-73.945446,older LCGMS file,
+84K775,Uncommon Brownsville North Charter School NYC,"51 Christopher Avenue, Brooklyn, NY 11212",40.672462,-73.906552,older LCGMS file,
+84K711,Uncommon Brownsville South Charter School NYC,"985 Rockaway Avenue, Brooklyn, NY 11212",40.656068,-73.907245,older LCGMS file,
+84K724,Uncommon Canarsie Charter School NYC,"1070 East 104 Street, Brooklyn, NY 11236",40.644203,-73.892264,older LCGMS file,
+84K777,Uncommon Crown Heights Charter School NYC,"1137 Herkimer Street, Brooklyn, NY 11233",40.677805,-73.915843,older LCGMS file,
+84K593,Uncommon Excellence Boys Charter School NYC,"225 Patchen Avenue, Brooklyn, NY 11233",40.683447,-73.925846,NYC GeoSearch,"225 PATCHEN AVENUE, Brooklyn, NY, USA"
+84K712,Uncommon Excellence Girls Charter School NYC,"795 Madison Street, Brooklyn, NY 11221",40.688122,-73.924377,NYC GeoSearch,"795 MADISON STREET, Brooklyn, NY, USA"
+84K608,Uncommon Kings Charter School NYC,"1084 Lenox Road, Brooklyn, NY 11212",40.658295,-73.920109,older LCGMS file,
+84K355,Uncommon Williamsburg Charter School NYC,"157 Wilson Street, Brooklyn, NY 11211",40.706023,-73.961476,older LCGMS file,
+84X539,United Charter High School for Advanced Math and Science,"99 Terrace View Avenue, Bronx, NY 10463",40.877105,-73.912256,older LCGMS file,
+84X202,United Charter High School for Advanced Math and Science II,"900 Tinton Avenue, Bronx, NY 10456",40.821675,-73.903546,older LCGMS file,
+84K738,United Charter High School for Advanced Math and Science III,"3000 Avenue X, Brooklyn, NY 11235",40.594124,-73.937696,older LCGMS file,
+84Q320,United Charter High School for Advanced Math and Science IV,"156-10 Baisley Boulevard, Queens, NY 11434",40.675633,-73.783342,older LCGMS file,
+84X553,United Charter High School for the Humanities,"99 Terrace View Avenue, Bronx, NY 10463",40.877105,-73.912256,older LCGMS file,
+84X208,United Charter High School for the Humanities II,"900 Tinton Avenue, Bronx, NY 10456",40.821675,-73.903546,older LCGMS file,
+84Q373,United Charter High School for the Humanities IV,"100-00 Beach Channel Drive, Queens, NY 11694",40.586066,-73.822624,older LCGMS file,
+84K757,Unity Preparatory Charter School of Brooklyn,"432 Monroe Street, Brooklyn, NY 11221",40.686592,-73.940747,older LCGMS file,
+84X393,University Prep Charter High School,"600 Saint Ann's Avenue, Bronx, NY 10455",40.815498,-73.91224,older LCGMS file,
+84X615,University Prep Charter Middle School,"470 Jackson Avenue, Bronx, NY 10455",40.811162,-73.909804,older LCGMS file,
+84X597,Urban Assembly Charter School for Computer Science,"447 Wales Avenue, Bronx, NY 10455",40.810430,-73.908420,NYC GeoSearch,"447 WALES AVENUE, Bronx, NY, USA"
+84K417,Urban Dove Team Charter School,"1256 East 21 Street, Brooklyn, NY 11210",40.622443,-73.955040,NYC GeoSearch,"1256 EAST 21 STREET, Brooklyn, NY, USA"
+84X610,Urban Dove Team Charter School II,"671 Prospect Avenue, Bronx, NY 10455",40.815681,-73.903616,NYC GeoSearch,"671 PROSPECT AVENUE, Bronx, NY, USA"
+84Q428,Urban Dove Team Charter School III,"31-20 37 Street, Queens, NY 11103",40.761601,-73.919478,NYC GeoSearch,"31-20 37 STREET, Astoria, NY, USA"
+84M424,Urban Dove Team Charter School IV,"230 East 123 Street, Manhattan, NY 10035",40.801540,-73.935290,NYC GeoSearch,"230 EAST 123 STREET, New York, NY, USA"
+84K979,Urban Dove Team Charter School V,"181 Suydam Street, Brooklyn, NY 11221",40.699937,-73.926165,NYC GeoSearch,"181 SUYDAM STREET, Brooklyn, NY, USA"
+84Q387,Valence College Preparatory Charter School,"97-29 64 Road, Queens, NY 11374",40.729725,-73.858606,NYC GeoSearch,"97-29 64 ROAD, Rego Park, NY, USA"
+84Q304,VOICE Charter School of New York,"36-24 12 Street, Queens, NY 11106",40.760376,-73.939425,older LCGMS file,
+84M338,WHIN Music Community Charter School,"528 West 162 Street, Manhattan, NY 10032",40.836430,-73.941398,NYC GeoSearch,"528 WEST 162 STREET, New York, NY, USA"
+84X633,Wildflower New York Charter School,"1332 Fulton Avenue, Bronx, NY 10456",40.832991,-73.902497,NYC GeoSearch,"1332 FULTON AVENUE, Bronx, NY, USA"
+84K473,Williamsburg Charter High School,"198 Varet Street, Brooklyn, NY 11206",40.703695,-73.935967,older LCGMS file,
+84X631,Zeta Charter School – Mount Eden,"1325 Jerome Avenue, Bronx, NY 10452",40.838620,-73.919275,NYC GeoSearch,"1325 JEROME AVENUE, Bronx, NY, USA"
+84Q436,Zeta Charter School – Queens 2,"133-50 41 Avenue, Queens, NY 11355",40.757676,-73.830148,NYC GeoSearch,"133-50 41 AVENUE, Flushing, NY, USA"
+84Q434,Zeta Charter School – Queens Elmhurst,"55-30 Junction Boulevard, Queens, NY 11373",40.73786,-73.866348,older LCGMS file,
+84Q433,Zeta Charter School – Queens Jamaica,"159-26 Jamaica Avenue, Queens, NY 11432",40.703119,-73.799373,NYC GeoSearch,"159-26 JAMAICA AVENUE, Jamaica, NY, USA"
+84X632,Zeta Charter School – Tremont Park,"1910 Arthur Avenue, Bronx, NY 10457",40.845459,-73.893016,NYC GeoSearch,"1910 ARTHUR AVENUE, Bronx, NY, USA"
+84M373,Zeta Charter Schools - Inwood,"401 West 218 Street, Manhattan, NY 10034",40.870830,-73.912200,NYC GeoSearch,"401 WEST 218 STREET, New York, NY, USA"
+84X609,Zeta Charter Schools - South Bronx,"425 Westchester Avenue, Bronx, NY 10455",40.816760,-73.915660,NYC GeoSearch,"425 WESTCHESTER AVENUE, Bronx, NY, USA"

@@ -1,0 +1,289 @@
+school_id,school_name,borough,address,grades,grade_range,school_level,latitude,longitude
+84X491,Academic Leadership Charter School,Bronx,"677 East 141 Street, Bronx, NY 10454","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10",K–10,K–12,40.807335,-73.912731
+84Q359,Academy of the City Charter School,Queens,"31-29 60 Street, Queens, NY 11377","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.756931,-73.902676
+84X407,Access Bronx Charter School,Bronx,"388 Willis Avenue, Bronx, NY 10454","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.812512,-73.92039
+84K774,Achievement First Apollo Charter School,Brooklyn,"350 Linwood Street, Brooklyn, NY 11208","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.677104,-73.883433
+84K680,Achievement First Aspire Charter School,Brooklyn,"475 Euclid Avenue, Brooklyn, NY 11208","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.675736,-73.871516
+84K626,Achievement First Brownsville Charter School,Brooklyn,"2021 Bergen Street, Brooklyn, NY 11233","K, 1, 2, 3, 4, 5, 6, 7, 8, 9",K–9,K–12,40.674103,-73.913273
+84K538,Achievement First Bushwick Charter School,Brooklyn,"1300 Greene Avenue, Brooklyn, NY 11237","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.697781,-73.919777
+84K356,Achievement First Crown Heights Charter School,Brooklyn,"790 East New York Avenue, Brooklyn, NY 11203","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.662447,-73.936382
+84K358,Achievement First East New York Charter School,Brooklyn,"557 Pennsylvania Avenue, Brooklyn, NY 11207","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.663673,-73.893754
+84K508,Achievement First Endeavor Charter School,Brooklyn,"510 Waverly Avenue, Brooklyn, NY 11238","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.682645,-73.965762
+84Q416,Achievement First Legacy Charter School,Queens,"118-49 Montauk Street, Queens, NY 11412","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.688268,-73.763478
+84K788,Achievement First Linden Charter School,Brooklyn,"800 Van Siclen Avenue, Brooklyn, NY 11207","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.66011,-73.885387
+84K784,Achievement First North Brooklyn Preparatory Charter School,Brooklyn,"200 Woodbine Street, Brooklyn, NY 11221","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.694018,-73.915263
+84K876,Achievement First Voyager Charter School,Brooklyn,"35 Starr Street, Brooklyn, NY 11221","9, 10, 11, 12",9–12,High School,40.70069,-73.927481
+84X611,AECI II: NYC Charter High School for Computer Engineering and Innovation,Bronx,"1000 Walton Avenue, Bronx, NY 10452","6, 9, 10, 11, 12",6–12,Middle & High School,40.830434,-73.921905
+84M705,Amber Charter School East Harlem,Manhattan,"220 East 106 Street, Manhattan, NY 10029","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.791238,-73.943908
+84M390,Amber Charter School Inwood,Manhattan,"532 West 215 Street, Manhattan, NY 10034","K, 1, 2, 3, 4",K–4,Elementary School,40.870380,-73.917644
+84X592,Amber Charter School Kingsbridge,Bronx,"3120 Corlear Avenue, Bronx, NY 10463","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.88073,-73.907294
+84X471,American Dream Charter School,Bronx,"510 East 141 Street, Bronx, NY 10454","6, 7, 8, 9, 10, 11, 12",6–12,Middle & High School,40.80937,-73.917584
+84M387,American Dream Charter School II,Manhattan,"652 West 187 Street, Manhattan, NY 10033",9,9,High School,40.853496,-73.932828
+84X460,Atmosphere Academy Public Charter School,Bronx,"22 Marble Hill Avenue, Bronx, NY 10463","6, 7, 8, 9, 10, 11, 12",6–12,Middle & High School,40.875161,-73.910426
+84K782,Bedford Stuyvesant New Beginnings Charter School,Brooklyn,"82 Lewis Avenue, Brooklyn, NY 11206","4, 5, 6, 7, 8, 9, 10, 11",4–11,K–12,40.694679,-73.93739
+84K966,Bedford Stuyvesant New Beginnings Charter School II,Brooklyn,"82 Lewis Avenue, Brooklyn, NY 11206","K, 1, 2, 3",K–3,Elementary School,40.694679,-73.93739
+84K037,Beginning with Children Charter School II,Brooklyn,"215 Heyward Street, Brooklyn, NY 11206","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.703624,-73.953146
+84X613,Bold Charter School,Bronx,"1909 Daly Avenue, Bronx, NY 10460","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.840662,-73.884888
+84R076,Bridge Preparatory Charter School,Staten Island,"715 Ocean Terrace, Staten Island, NY 10301","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.608517,-74.102078
+84X628,Brilla Caritas Charter School,Bronx,"2336 Andrews Avenue, Bronx, NY 10468","K, 1, 2, 3, 4, 5, 6",K–6,Elementary School,40.861907,-73.906595
+84X387,Brilla College Preparatory Charter School,Bronx,"413 East 144 Street, Bronx, NY 10454","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, Special Ed",K–12,K–12,40.812671,-73.919566
+84X629,Brilla Pax Charter School,Bronx,"1248 Nelson Avenue, Bronx, NY 10452","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.838750,-73.924304
+84X586,Brilla Veritas Charter School,Bronx,"600 East 156 Street, Bronx, NY 10455","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.818669,-73.909368
+84X419,Bronx Academy of Promise Charter School,Bronx,"1349 Inwood Avenue, Bronx, NY 10452","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8, 9",Pre-K–9,K–12,40.839495,-73.919595
+84X619,Bronx Arts and Science Charter School,Bronx,"925 Hutchinson River Parkway, Bronx, NY 10465","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",Pre-K–8,K–8,40.825848,-73.836727
+84X718,Bronx Charter School for Better Learning,Bronx,"3740 Baychester Avenue, Bronx, NY 10466","Pre-K, K, 1, 2, 3, 4, 5, Special Ed",Pre-K–5,Elementary School,40.884343,-73.840254
+84X484,Bronx Charter School for Better Learning II,Bronx,"2545 Gunther Avenue, Bronx, NY 10469","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.863735,-73.83607
+84X255,Bronx Charter School for Excellence,Bronx,"1960 Benedict Avenue, Bronx, NY 10462","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.834172,-73.859133
+84X579,Bronx Charter School for Excellence 2,Bronx,"1804 Holland Avenue, Bronx, NY 10462","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.845992,-73.864458
+84X589,Bronx Charter School for Excellence 3,Bronx,"3956 Carpenter Avenue, Bronx, NY 10466","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.888309,-73.863554
+84X608,Bronx Charter School for Excellence 4,Bronx,"4300 Murdock Avenue, Bronx, NY 10466","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.898680,-73.842252
+84X620,Bronx Charter School for Excellence 5,Bronx,"1946 Bathgate Avenue, Bronx, NY 10457","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.847507,-73.896579
+84X487,Bronx Charter School for Excellence 6,Bronx,"681 Kelly Street, Bronx, NY 10455","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.815429,-73.902139
+84X465,Bronx Charter School for Excellence 7,Bronx,"192 East 151 Street, Bronx, NY 10451","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.820331,-73.927419
+84X630,Bronx Charter School for Excellence 8,Bronx,"263 East 203 Street, Bronx, NY 10458","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.873660,-73.884320
+84X648,Bronx Charter School for Excellence 9,Bronx,"681 Kelly Street, Bronx, NY 10455","3, 4, 5, 8",3–8,K–8,40.815429,-73.902139
+84X730,Bronx Charter School for the Arts,Bronx,"950 Longfellow Avenue, Bronx, NY 10474","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.82142,-73.88654
+84X398,Bronx Community Charter School,Bronx,"3170 Webster Avenue, Bronx, NY 10467","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.872447,-73.87545
+84X389,Bronx Global Learning Institute for Girls Charter School,Bronx,"750 Concourse Village West, Bronx, NY 10451","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.823174,-73.923326
+84X703,Bronx Preparatory Charter School,Bronx,"3872 Third Avenue, Bronx, NY 10457","6, 7, 8, 9, 10, 11, 12",6–12,Middle & High School,40.83889,-73.900662
+84K652,Brooklyn Ascend Charter School,Brooklyn,"205 Rockaway Parkway, Brooklyn, NY 11212","3, 4, 5, 6, 8, 9, 10, 11, 12",3–12,K–12,40.662034,-73.921129
+84K964,Brooklyn Ascend Charter School 6,Brooklyn,"205 Rockaway Parkway, Brooklyn, NY 11212","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.662034,-73.921129
+84K701,Brooklyn Charter School,Brooklyn,"545 Willoughby Avenue, Brooklyn, NY 11206","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.69407,-73.94756
+84K791,Brooklyn Dreams Charter School,Brooklyn,"259 Parkville Avenue, Brooklyn, NY 11230","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.631733,-73.969686
+84K892,Brooklyn Emerging Leaders Academy Charter School,Brooklyn,"125 Stuyvesant Avenue, Brooklyn, NY 11221","9, 10, 11, 12",9–12,High School,40.691274,-73.933697
+84K731,Brooklyn Excelsior Charter School,Brooklyn,"856 Quincy Street, Brooklyn, NY 11221","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.689842,-73.925506
+84K803,Brooklyn Laboratory Charter School,Brooklyn,"77 Sands Street, Brooklyn, NY 11226","7, 9, 10, 11, 12",7–12,Middle & High School,40.700452,-73.987407
+84K766,Brooklyn Prospect Charter School Bed-Stuy Clinton Hill Campus,Brooklyn,"272 Macon Street, Brooklyn, NY 11216","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.681842,-73.939677
+84K879,Brooklyn Prospect Charter School Downtown Campus,Brooklyn,"80 Willoughby Street, Brooklyn, NY 11201","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.691955,-73.985514
+84K928,Brooklyn Prospect Charter School Sunset Yards Campus,Brooklyn,"341 39 Street, Brooklyn, NY 11232","K, 1, 2, 3, 4, 5, 6, 7, 8, 12",K–12,K–12,40.653426,-74.007010
+84K707,Brooklyn Prospect Charter School Windsor Terrace Campus,Brooklyn,"3002 Fort Hamilton Parkway, Brooklyn, NY 11218","K, 1, 6",K–6,Elementary School,40.648404,-73.978508
+84K937,Brooklyn RISE Charter School,Brooklyn,"9 Hanover Place, Brooklyn, NY 11201","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.688913,-73.982133
+84K740,Brooklyn Scholars Charter School,Brooklyn,"2635 Linden Boulevard, Brooklyn, NY 11208","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.668838,-73.86719
+84K758,Brooklyn Urban Garden Charter School,Brooklyn,"500 19 Street, Brooklyn, NY 11215","6, 7, 8",6–8,Middle School,40.656944,-73.983115
+84M522,Broome Street Academy Charter High School,Manhattan,"522 Broome Street, Manhattan, NY 10013","9, 10, 11, 12, Special Ed",9–12,High School,40.723980,-74.003775
+84K737,Brownsville Ascend Charter School,Brooklyn,"1501 Pitkin Avenue, Brooklyn, NY 11212","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.6686,-73.918122
+84K710,Brownsville Collegiate Charter School,Brooklyn,"140 Montrose Avenue, Brooklyn, NY 11206","K, 1, 2, 3, 4, 8",K–8,K–8,40.706981,-73.943785
+84K793,Bushwick Ascend Charter School,Brooklyn,"751 Knickerbocker Avenue, Brooklyn, NY 11221","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.693557,-73.909105
+84K759,Canarsie Ascend Charter School,Brooklyn,"9719 Flatlands Avenue, Brooklyn, NY 11236","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.643826,-73.90043
+84X627,Capital Preparatory Bronx Charter School,Bronx,"755 Co-op City Boulevard, Bronx, NY 10475","6, 7, 8, 9, 10, 11, 12, Special Ed",6–12,Middle & High School,40.880221,-73.826964
+84M204,Capital Preparatory Harlem Charter School,Manhattan,"2041 Madison Avenue, Manhattan, NY 10035","6, 7, 8, 9, 10, 11, 12",6–12,Middle & High School,40.808420,-73.938330
+84X599,Cardinal McCloskey Community Charter School,Bronx,"685 East 182 Street, Bronx, NY 10457","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.851393,-73.887055
+84K790,Central Brooklyn Ascend Charter School,Brooklyn,"465 East 29 Street, Brooklyn, NY 11210","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.639271,-73.9493
+84Q083,Central Queens Academy Charter School,Queens,"88-14 Justice Avenue, Queens, NY 11373","K, 1, 2, 3, 4",K–4,Elementary School,40.736629,-73.875276
+84Q423,Central Queens Academy Charter School II,Queens,"88-14 Justice Avenue, Queens, NY 11373","K, 1, 2, 3, 5, 6, 7, 8",K–8,K–8,40.736629,-73.875276
+84Q340,Challenge Preparatory Charter School,Queens,"710 Hartman Lane, Queens, NY 11691","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.599891,-73.763987
+84X429,Charter High School for Law and Social Justice,Bronx,"1960 University Avenue, Bronx, NY 10453","6, 7, 8, 9, 10, 11, 12",6–12,Middle & High School,40.853175,-73.912682
+84X124,Children's Aid College Preparatory Charter School,Bronx,"1919 Prospect Avenue, Bronx, NY 10457","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.843546,-73.889755
+84X554,Choice Charter School,Bronx,"423 East 138 Street, Bronx, NY 10454","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.808695,-73.921887
+84K807,Collegiate Academy for Mathematics and Personal Awareness Charter School,Brooklyn,"1962-84 Linden Boulevard, Brooklyn, NY 11207",8,8,Middle School,40.658973,-73.889674
+84K702,Community Partnership Charter School,Brooklyn,"241 Emerson Place, Brooklyn, NY 11205","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8",Pre-K–8,K–8,40.690202,-73.961478
+84K536,Community Roots Charter School,Brooklyn,"51 Saint Edwards Street, Brooklyn, NY 11205","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.695633,-73.978215
+84K789,Compass Charter School,Brooklyn,"300 Adelphi Street, Brooklyn, NY 11205","Pre-K, K, 1, 2, 3, 4, 5, Special Ed",Pre-K–5,Elementary School,40.688811,-73.971009
+84K744,Coney Island Preparatory Public Charter School,Brooklyn,"501 West Avenue, Brooklyn, NY 11224","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, Special Ed",K–12,K–12,40.5825,-73.973122
+84X612,Creo College Preparatory Charter School,Bronx,"524 Courtlandt Avenue, Bronx, NY 10451","5, 6, 7, 8",5–8,Middle School,40.816153,-73.919431
+84K792,Cultural Arts Academy Charter School At Spring Creek,Brooklyn,"1400 Linden Boulevard, Brooklyn, NY 11212","K, 1, 2, 3, 4, 5, 6",K–6,Elementary School,40.654512,-73.90834
+84K910,Cypress Hills Ascend Charter School,Brooklyn,"396 Grant Avenue, Brooklyn, NY 11208","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.681204,-73.867073
+84M350,Democracy Preparatory Charter School,Manhattan,"2230 5 Avenue, Manhattan, NY 10037","6, 7, 8, 9, 10, 11, 12",6–12,Middle & High School,40.813184,-73.937322
+84X649,Democracy Preparatory Endurance Charter School,Bronx,"1000 Westchester Avenue, Bronx, NY 10459","Pre-K, K, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12",Pre-K–12,K–12,40.823540,-73.893400
+84M481,Democracy Preparatory Harlem Charter School,Manhattan,"207 West 133 Street, Manhattan, NY 10030","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.814258,-73.945214
+84X482,Dr. Richard Izquierdo Health and Science Charter School,Bronx,"800 Home Street, Bronx, NY 10456","6, 7, 8, 9, 10, 11, 12",6–12,Middle & High School,40.827743,-73.900105
+84M382,DREAM Charter School East Harlem,Manhattan,"1991 Second Avenue, Manhattan, NY 10029","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.788221,-73.944214
+84X639,Dream Charter School Highbridge,Bronx,"1166-1182 River Avenue, Bronx, NY 10452","K, 1, 2, 3, 4, 6, 7, 8",K–8,K–8,40.834720,-73.921510
+84X614,Dream Charter School Mott Haven,Bronx,"20 Bruckner Boulevard, Bronx, NY 10454","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.807040,-73.929072
+84X635,Earl Monroe New Renaissance Basketball Charter School,Bronx,"647 Elton Avenue, Bronx, NY 10455","9, 10, 11, 12",9–12,High School,40.818340,-73.915270
+84R070,Early College Charter School,Staten Island,"1441 South Avenue, Staten Island, NY 10314","8, 9, 10, 11, 12, Special Ed",8–12,Middle & High School,40.604468,-74.180690
+84K929,East Brooklyn Ascend Charter School,Brooklyn,"260 Shepherd Avenue, Brooklyn, NY 11208","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.678193,-73.882048
+84K934,East Flatbush Ascend Charter School,Brooklyn,"870 Albany Avenue, Brooklyn, NY 11203","K, 1, 2, 3, 4",K–4,Elementary School,40.652573,-73.939621
+84M518,East Harlem Scholars Academy Charter School,Manhattan,"2017 1 Avenue, Manhattan, NY 10029","Pre-K, K, 9, 10, 11, 12",Pre-K–12,K–12,40.788420,-73.941800
+84M168,East Harlem Scholars Academy Charter School II,Manhattan,"2050 Second Avenue, Manhattan, NY 10029","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.790263,-73.942688
+84K911,Edmund W. Gordon Brooklyn Laboratory Charter School,Brooklyn,"77 Sands Street, Brooklyn, NY 11226","6, 7, 8",6–8,Middle School,40.700452,-73.987407
+84Q385,Elm Community Charter School,Queens,"79-17 51 Avenue, Queens, NY 11373","K, 1, 2, 3, 4, 5, 6",K–6,Elementary School,40.737200,-73.884062
+84K406,"EMBER Charter School for Mindful Education, Innovation and Transformation",Brooklyn,"500 Macon Street, Brooklyn, NY 11233","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.683241,-73.930813
+84X606,Emblaze Academy Charter School,Bronx,"1164 Garrison Avenue, Bronx, NY 10474","6, 7, 8",6–8,Middle School,40.820153,-73.888152
+84K704,Explore Charter School,Brooklyn,"655 Parkside Avenue, Brooklyn, NY 11226","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.656183,-73.951583
+84K742,Explore Empower Charter School,Brooklyn,"188 Rochester Avenue, Brooklyn, NY 11213","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.672762,-73.927973
+84K379,Explore Excel Charter School,Brooklyn,"1077 Remsen Avenue, Brooklyn, NY 11236","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.642792,-73.908806
+84X705,Family Life Academy Charter School,Bronx,"14 West 170 Street, Bronx, NY 10452","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.840421,-73.918293
+84X233,Family Life Academy Charter School II,Bronx,"296 East 140 Street, Bronx, NY 10454","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.811725,-73.925073
+84X472,Family Life Academy Charter School III,Bronx,"370 Gerard Avenue, Bronx, NY 10451","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.816218,-73.930281
+84X640,Family Life Academy Charter Schools High School,Bronx,"1401 Inwood Avenue, Bronx, NY 10452","9, 10, 11, 12",9–12,High School,40.840970,-73.919240
+84K933,Flatbush Ascend Charter School,Brooklyn,"123 Linden Boulevard, Brooklyn, NY 11226","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.652714,-73.954305
+84Q380,Forte Preparatory Academy Charter School,Queens,"51-35 Reeder Street, Queens, NY 11373","5, 6, 7, 8, 9, 10, 11, 12",5–12,Middle & High School,40.737415,-73.877854
+84M861,Future Leaders Institute Charter School,Manhattan,"134 West 122 Street, Manhattan, NY 10027","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.8063,-73.948013
+84M085,Global Community Charter School,Manhattan,"2350 5 Avenue, Manhattan, NY 10037","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8",Pre-K–8,K–8,40.816748,-73.93475
+84X165,Grand Concourse Academy Charter School,Bronx,"625 Bolton Avenue, Bronx, NY 10473","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.818509,-73.858738
+84M202,Great Oaks Kathleen Sherry Charter School,Manhattan,"240 Bleecker Street, Manhattan, NY 10014","6, 7, 8, 9, 10, 11, 12",6–12,Middle & High School,40.730578,-74.002906
+84Q321,Growing Up Green Charter School,Queens,"39-27 28 Street, Queens, NY 11101","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.753121,-73.935706
+84Q372,Growing Up Green Charter School II,Queens,"84-35 152 Street, Queens, NY 11432","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.713072,-73.807973
+84M284,Harlem Children's Zone Promise Academy Charter School,Manhattan,"245 West 129 Street, Manhattan, NY 10027","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.811874,-73.947315
+84M341,Harlem Children's Zone Promise Academy II Charter School,Manhattan,"35 East 125 Street, Manhattan, NY 10035","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.806211,-73.941014
+84M329,Harlem Link Charter School,Manhattan,"21 West 111 Street, Manhattan, NY 10026","Pre-K, K, 1, 2, 3, 4, 5, 6, 7",Pre-K–7,K–8,40.797874,-73.949699
+84M708,Harlem Prep Charter School,Manhattan,"240 East 123 Street, Manhattan, NY 10035","5, 7, 8, 9, 10, 11, 12",5–12,Middle & High School,40.801647,-73.935017
+84M335,Harlem Village Academy East Charter School,Manhattan,"2351 First Avenue, Manhattan, NY 10035","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8",Pre-K–8,K–8,40.798884,-73.933319
+84M709,Harlem Village Academy North Charter School,Manhattan,"244 West 144 Street, Manhattan, NY 10030","Pre-K, 5, 6, 7, 8, 9, 10, 11, 12",Pre-K–12,K–12,40.821535,-73.940941
+84M380,Harlem Village Academy West Charter School,Manhattan,"74 West 124 Street, Manhattan, NY 10027","K, 1, 2, 3, 4",K–4,Elementary School,40.806696,-73.945604
+84X652,Haven Charter High School,Bronx,"1529 Williamsbridge Road, Bronx, NY 10461","9, 10",9–10,High School,40.845094,-73.847319
+84K746,Hebrew Language Academy Charter School,Brooklyn,"2186 Mill Avenue, Brooklyn, NY 11234","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.613881,-73.912167
+84K895,Hebrew Language Academy Charter School 2,Brooklyn,"2286 Cropsey Avenue, Brooklyn, NY 11214","Pre-K, K, 1, 2, 3, 4, 5, 6, 7",Pre-K–7,K–8,40.595289,-73.997111
+84K362,Hellenic Classical Charter School,Brooklyn,"646 Fifth Avenue, Brooklyn, NY 11215","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8",Pre-K–8,K–8,40.662646,-73.992085
+84R077,Hellenic Classical Charter School - Staten Island,Staten Island,"1641 Richmond Avenue, Staten Island, NY 10314","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8",Pre-K–8,K–8,40.608027,-74.161784
+84K769,Hyde Leadership Charter School - Brooklyn,Brooklyn,"330 Alabama Avenue, Brooklyn, NY 11207","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.668167,-73.897835
+84X717,Icahn Charter School 1,Bronx,"1506 Brook Avenue, Bronx, NY 10457","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.838350,-73.904882
+84X378,Icahn Charter School 2,Bronx,"1640 Bronxdale Avenue, Bronx, NY 10462","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.84473,-73.858207
+84X422,Icahn Charter School 3,Bronx,"1500 Pelham Parkway South, Bronx, NY 10461","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.857026,-73.843125
+84X496,Icahn Charter School 4,Bronx,"1500 Pelham Parkway South, Bronx, NY 10461","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.857026,-73.843125
+84X538,Icahn Charter School 5,Bronx,"1500 Pelham Parkway South, Bronx, NY 10461","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.857026,-73.843125
+84X133,Icahn Charter School 6,Bronx,"1701 Fulton Avenue, Bronx, NY 10457","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.840891,-73.898166
+84X362,Icahn Charter School 7,Bronx,"1535 Story Avenue, Bronx, NY 10473","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.821776,-73.876918
+84K785,Imagine Me Leadership Charter School,Brooklyn,"39 Truxton Street, Brooklyn, NY 11233","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8",Pre-K–8,K–8,40.678650,-73.907770
+84M433,Innovation Charter High School,Manhattan,"410 East 100 Street, Manhattan, NY 10029","9, 10, 11, 12",9–12,High School,40.785671,-73.942548
+84X347,International Leadership Charter High School,Bronx,"3511 Bainbridge Avenue, Bronx, NY 10467","6, 7, 8, 9, 10, 11, 12",6–12,Middle & High School,40.881716,-73.878609
+84M478,Inwood Academy for Leadership Charter School,Manhattan,"3896 10 Avenue, Manhattan, NY 10034","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.865460,-73.918612
+84K927,Ivy Hill Preparatory Charter School,Brooklyn,"475 East 57 Street, Brooklyn, NY 11203","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.643889,-73.922732
+84M707,John V. Lindsay Wildcat Academy Charter School,Manhattan,"17 Battery Place, Manhattan, NY 10004","9, 10, 11, 12",9–12,High School,40.704884,-74.015927
+84R067,John W. Lavelle Preparatory Charter School,Staten Island,"1441 South Avenue, Staten Island, NY 10314","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, Special Ed",K–12,K–12,40.604468,-74.180690
+84X704,KIPP Academy Charter School,Bronx,"250 East 156 Street, Bronx, NY 10451","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.82316,-73.921631
+84K357,KIPP Always Mentally Prepared Charter School,Brooklyn,"1224 Park Place, Brooklyn, NY 11213","K, 1, 2, 3, 4, 5, 6, 7, 8, 9",K–9,K–12,40.672713,-73.936924
+84M389,KIPP Beyond Charter School,Manhattan,"535 West 121 Street, Manhattan, NY 10027","6, 7, 8, 9, 10, 11, 12",6–12,Middle & High School,40.811106,-73.960756
+84X616,KIPP Bronx Charter School II,Bronx,"2720 Jerome Avenue, Bronx, NY 10468","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.868560,-73.896090
+84X617,KIPP Bronx Charter School III,Bronx,"201 East 144 Street, Bronx, NY 10451","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.816397,-73.925684
+84X598,KIPP Freedom Charter School,Bronx,"1825 Prospect Avenue, Bronx, NY 10457","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.842084,-73.891116
+84M336,KIPP Infinity Charter School,Manhattan,"625 West 133 Street, Manhattan, NY 10027","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.819572,-73.957823
+84M068,KIPP NYC Washington Heights Academy Charter School,Manhattan,"21 Jumel Place, Manhattan, NY 10032","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.839305,-73.936159
+84M726,KIPP S.T.A.R. College Preparatory Charter School,Manhattan,"625 West 133 Street, Manhattan, NY 10027","K, 1, 2, 3, 4, 5, 6, 7, 8, 9",K–9,K–12,40.819572,-73.957823
+84K978,Kwenda Collegiate Girls Charter School,Brooklyn,"2520 Church Avenue, Brooklyn, NY 11226","K, 1",K–1,Elementary School,40.650361,-73.953977
+84K649,La Cima Charter School,Brooklyn,"800 Gates Avenue, Brooklyn, NY 11221","K, 1, 2, 3, 4, 5, Special Ed",K–5,Elementary School,40.68832,-73.932275
+84K956,Lamad Academy Charter School,Brooklyn,"1060 Clarkson Avenue, Brooklyn, NY 11212","6, 7, 8",6–8,Middle School,40.659288,-73.922919
+84K360,Launch Expeditionary Learning Charter School,Brooklyn,"1580 Dean Street, Brooklyn, NY 11213","6, 7, 8, 9, 10",6–10,Middle & High School,40.676094,-73.935688
+84X345,Leaders In Our Neighborhood Charter School,Bronx,"730 Bryant Avenue, Bronx, NY 10474","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.815477,-73.88577
+84K930,LEEP Dual Language Academy Charter School,Brooklyn,"5323 5 Avenue, Brooklyn, NY 11220","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.642845,-74.012175
+84X585,Legacy College Preparatory Charter School,Bronx,"416 Willis Avenue, Bronx, NY 10454","6, 7, 8, 9, 10, 11, 12",6–12,Middle & High School,40.813069,-73.919978
+84M320,Manhattan Charter School,Manhattan,"100 Attorney Street, Manhattan, NY 10002","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.718383,-73.984452
+84K733,"Math, Engineering, and Science Academy Charter High School",Brooklyn,"231 Palmetto Street, Brooklyn, NY 11221","9, 10, 11, 12",9–12,High School,40.695362,-73.915142
+84K970,"Math, Engineering, and Science Academy Charter High School 2",Brooklyn,"1222 63 Street, Brooklyn, NY 11219","9, 10",9–10,High School,40.627798,-74.001891
+84Q704,Merrick Academy - Queens Public Charter School,Queens,"221-06 Merrick Boulevard, Queens, NY 11413","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.678250,-73.747970
+84Q298,Middle Village Preparatory Charter School,Queens,"68-02 Metropolitan Avenue, Queens, NY 11379","6, 7, 8",6–8,Middle School,40.712264,-73.888475
+84X177,Mott Hall Charter School,Bronx,"1260 Franklin Avenue, Bronx, NY 10456","6, 7, 8",6–8,Middle School,40.830995,-73.902705
+84X394,Mott Haven Charter School,Bronx,"170 Brown Place, Bronx, NY 10454","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",Pre-K–8,K–8,40.806381,-73.921149
+84M100,Neighborhood Charter School of Harlem,Manhattan,"691 St Nicholas Avenue, Manhattan, NY 10030","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.823664,-73.945366
+84X623,Neighborhood Charter School: Bronx,Bronx,"411 Wales Avenue, Bronx, NY 10454","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.808915,-73.909049
+84K736,New American Academy Charter School,Brooklyn,"9301 Avenue B, Brooklyn, NY 11236","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.651022,-73.91402
+84K486,New Dawn Charter High School,Brooklyn,"242 Hoyt Street, Brooklyn, NY 11217","9, 10, 11, 12",9–12,High School,40.682902,-73.99029
+84Q388,New Dawn Charter High School II,Queens,"89-25 161 Street, Queens, NY 11432","9, 10, 11, 12",9–12,High School,40.705857,-73.799328
+84M353,New Heights Academy Charter School,Manhattan,"1818 Amsterdam Avenue, Manhattan, NY 10031","6, 7, 8, 9, 10, 11, 12, Special Ed",6–12,Middle & High School,40.828498,-73.945239
+84R012,New Ventures Charter School,Staten Island,"1441 South Avenue, Staten Island, NY 10314","9, 10, 11, 12, Special Ed",9–12,High School,40.604468,-74.180690
+84R073,New World Preparatory Charter School,Staten Island,"285 Clove Road, Staten Island, NY 10310","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.633104,-74.125389
+84M263,New York City Charter School of the Arts,Manhattan,"241 Water Street, Manhattan, NY 10038","6, 7, 8, Special Ed",6–8,Middle School,40.707810,-74.002461
+84M483,New York French-American Charter School,Manhattan,"311 West 120 Street, Manhattan, NY 10027","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8",Pre-K–8,K–8,40.80726,-73.954135
+84K693,Northside Charter High School,Brooklyn,"424 Leonard Street, Brooklyn, NY 11222","9, 10, 11, 12",9–12,High School,40.719819,-73.948625
+84X461,Nuasin Next Generation Charter School,Bronx,"180 West 165 Street, Bronx, NY 10452","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.834591,-73.929796
+84X587,NYC Autism Charter School Bronx,Bronx,"1180 Tinton Avenue, Bronx, NY 10456","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.828419,-73.900721
+84M337,NYC Autism Charter School East Harlem,Manhattan,"433 East 100 Street, Manhattan, NY 10029","1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, Special Ed",1–12,K–12,40.785258,-73.941526
+84X395,"NYC Charter High School for Architecture, Engineering and Construction Industries (AECI)",Bronx,"838 Brook Avenue, Bronx, NY 10451","6, 7, 9, 10, 11, 12",6–12,Middle & High School,40.822015,-73.910877
+84M279,Opportunity Charter School,Manhattan,"240 West 113 Street, Manhattan, NY 10026","6, 7, 8, 9, 10, 11, 12, Special Ed",6–12,Middle & High School,40.801689,-73.954908
+84Q706,Our World Neighborhood Charter School,Queens,"36-12 35 Avenue, Queens, NY 11106","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.75616,-73.92432
+84Q386,Our World Neighborhood Charter School 2,Queens,"135-25 79 Street, Queens, NY 11414","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.671256,-73.855880
+84Q418,Our World Neighborhood Charter School 3,Queens,"108-68 Roosevelt Avenue, Queens, NY 11368","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.751282,-73.856133
+84K651,PAVE Academy Charter School,Brooklyn,"732 Henry Street, Brooklyn, NY 11231","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.675928,-74.003371
+84Q170,Peninsula Preparatory Academy Charter School,Queens,"611 Beach 19 Street, Queens, NY 11691","Pre-K, K, 1, 2, 3, 4, 5",Pre-K–5,Elementary School,40.600664,-73.752036
+84X185,Pharos Academy Charter School,Bronx,"1001 Intervale Avenue, Bronx, NY 10459","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.823135,-73.896878
+84Q705,Renaissance Charter School,Queens,"35-59 81 Street, Queens, NY 11372","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",Pre-K–12,K–12,40.751311,-73.885533
+84Q414,Renaissance Charter School 2,Queens,"45-20 83 Street, Queens, NY 11373","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.740860,-73.882085
+84R083,Richmond Preparatory Charter School,Staten Island,"2245 Richmond Avenue, Staten Island, NY 10314","6, 7, 8, Special Ed",6–8,Middle School,40.592276,-74.162520
+84Q341,Riverton Street Charter School,Queens,"118-34 Riverton Street, Queens, NY 11412","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.689465,-73.763043
+84Q342,Rochdale Early Advantage Charter School,Queens,"122-05 Smith Street, Queens, NY 11434","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8",Pre-K–8,K–8,40.680008,-73.778612
+84X486,Rosalyn Yalow Charter School,Bronx,"650 Grand Concourse, Bronx, NY 10451","K, 1, 2, 3, 4, 5, 6, 7",K–7,K–8,40.820506,-73.925489
+84M295,School in the Square Public Charter School,Manhattan,"120 Wadsworth Avenue, Manhattan, NY 10033","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",Pre-K–11,K–12,40.848617,-73.935871
+84M702,Sisulu-Walker Charter School of Harlem,Manhattan,"71-111 Convent Avenue, Manhattan, NY 10027","K, 1, 2, 3, 4, 5, 6",K–6,Elementary School,40.815458,-73.952908
+84X309,South Bronx Charter School for International Cultures and the Arts,Bronx,"164 Bruckner Boulevard, Bronx, NY 10454","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.803044,-73.918036
+84X346,South Bronx Classical Charter School,Bronx,"977 Fox Street, Bronx, NY 10459","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.822443,-73.893902
+84X364,South Bronx Classical Charter School II,Bronx,"333 East 135 Street, Bronx, NY 10454","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.808034,-73.926204
+84X489,South Bronx Classical Charter School III,Bronx,"3458 Third Avenue, Bronx, NY 10456","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.829518,-73.906195
+84X588,South Bronx Classical Charter School IV,Bronx,"757 Concourse Village West, Bronx, NY 10451","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.823917,-73.923246
+84X653,South Bronx Classical Charter School V,Bronx,"3880 Sedgwick Avenue, Bronx, NY 10463","K, 1",K–1,Elementary School,40.882547,-73.893714
+84X581,South Bronx Community Charter High School,Bronx,"1110 Washington Avenue, Bronx, NY 10456","9, 10, 11, 12",9–12,High School,40.828740,-73.907890
+84X492,South Bronx Early College Academy Charter School,Bronx,"766 Westchester Avenue, Bronx, NY 10455","6, 7, 8",6–8,Middle School,40.818225,-73.904602
+84M388,St. HOPE Leadership Academy Charter School,Manhattan,"222 West 134 Street, Manhattan, NY 10030","6, 7, 8",6–8,Middle School,40.815016,-73.945123
+84R088,Staten Island Hebrew Public Charter School,Staten Island,"829 Father Capodanno Boulevard, Staten Island, NY 10305","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.575880,-74.083340
+84X497,Storefront Academy Charter School,Bronx,"609 Jackson Avenue, Bronx, NY 10455","K, 1, 2, 3, 4, 5",K–5,Elementary School,40.814962,-73.908777
+84M383,Storefront Academy Harlem Charter School,Manhattan,"439 East 115 Street, Manhattan, NY 10029","K, 1, 2, 3, 4, 5, 6",K–6,Elementary School,40.794927,-73.934370
+84X637,Strive Charter School,Bronx,"604 East 139 Street, Bronx, NY 10454","K, 1, 2, 3, 4",K–4,Elementary School,40.806569,-73.915377
+84K367,Success Academy Charter School - Bed Stuy 1,Brooklyn,"70 Tompkins Avenue, Brooklyn, NY 11206","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, Special Ed",K–12,K–12,40.697152,-73.946641
+84K125,Success Academy Charter School - Bed Stuy 2,Queens,"92-53 Springfield Boulevard, Queens, NY 11428","K, 1, 2, 3, 4, 5, Special Ed",K–5,Elementary School,40.723399,-73.736907
+84K883,Success Academy Charter School - Bed Stuy 3,Brooklyn,"787 Lafayette Avenue, Brooklyn, NY 11221","2, 3, 4, 5, 6, 7, 8, Special Ed",2–8,K–8,40.691037,-73.941342
+84K772,Success Academy Charter School - Bensonhurst,Brooklyn,"99 Avenue P, Brooklyn, NY 11204","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.60754,-73.984661
+84K781,Success Academy Charter School - Bergen Beach,Brooklyn,"1420 East 68 Street, Brooklyn, NY 11234","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.621224,-73.91287
+84X493,Success Academy Charter School - Bronx 1,Bronx,"339 Morris Avenue, Bronx, NY 10451","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.813641,-73.925313
+84X494,Success Academy Charter School - Bronx 2,Bronx,"450 Saint Paul's Place, Bronx, NY 10456","K, 1, 2, 3, 4, 5, 6, 7, Special Ed",K–7,K–8,40.836404,-73.905014
+84X380,Success Academy Charter School - Bronx 3,Bronx,"1000 Teller Avenue, Bronx, NY 10456","K, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, Special Ed",K–12,K–12,40.827941,-73.914374
+84X464,Success Academy Charter School - Bronx 4,Bronx,"885 Bolton Avenue, Bronx, NY 10473","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.823526,-73.859662
+84K882,Success Academy Charter School - Bushwick,Brooklyn,"139 Menahan Street, Brooklyn, NY 11221","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.695717,-73.919473
+84K129,Success Academy Charter School - Cobble Hill,Brooklyn,"284 Baltic Street, Brooklyn, NY 11201","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.685419,-73.993351
+84K741,Success Academy Charter School - Crown Heights,Brooklyn,"330 Crown Street, Brooklyn, NY 11225","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.666181,-73.949013
+84Q375,Success Academy Charter School - Far Rockaway,Queens,"10-45 Nameoke Street, Queens, NY 11691","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.603622,-73.749097
+84K886,Success Academy Charter School - Flatbush,Brooklyn,"15 Snyder Avenue, Brooklyn, NY 11226","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.648568,-73.957639
+84M351,Success Academy Charter School - Harlem 1,Manhattan,"34 West 118 Street, Manhattan, NY 10026","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, Special Ed",K–12,K–12,40.80247,-73.946716
+84M384,Success Academy Charter School - Harlem 2,Manhattan,"144-176 East 128 Street, Manhattan, NY 10035","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.805953,-73.935179
+84M385,Success Academy Charter School - Harlem 3,Manhattan,"410 East 100 Street, Manhattan, NY 10029","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.785671,-73.942548
+84M386,Success Academy Charter School - Harlem 4,Manhattan,"240 West 113 Street, Manhattan, NY 10026","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.801689,-73.954908
+84M482,Success Academy Charter School - Harlem 5,Manhattan,"301 West 140 Street, Manhattan, NY 10030","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.819767,-73.944433
+84M170,Success Academy Charter School - Hell's Kitchen,Manhattan,"439 West 49 Street, Manhattan, NY 10019","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.76337,-73.990593
+84M358,Success Academy Charter School - Hudson Yards,Manhattan,"500 West 41 Street, Manhattan, NY 10036","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.759034,-73.996098
+84X780,Success Academy Charter School - Norwood,Bronx,"268 East 207 Street, Bronx, NY 10467","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.875360,-73.877524
+84X647,Success Academy Charter School - NYC 12,Bronx,"2169 Blackrock Avenue, Bronx, NY 10472","5, 6, 7, Special Ed",5–7,Middle School,40.829482,-73.850984
+84Q422,Success Academy Charter School - NYC 14,Queens,"158-10 101 Street, Queens, NY 11414","5, 6, Special Ed",5–6,Middle School,40.661348,-73.833086
+84X645,Success Academy Charter School - NYC 5,Bronx,"760 East Gun Hill Road, Bronx, NY 10467","K, 1, Special Ed",K–1,Elementary School,40.876078,-73.863806
+84X646,Success Academy Charter School - NYC 6,Bronx,"760 East Gun Hill Road, Bronx, NY 10467","1, 2, 3, 4, Special Ed",1–4,Elementary School,40.876078,-73.863806
+84X886,Success Academy Charter School - NYC 7,Bronx,"124 Eames Place, Bronx, NY 10468","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.869296,-73.901525
+84K756,Success Academy Charter School - Prospect Heights,Brooklyn,"760 Prospect Place, Brooklyn, NY 11216","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.67438,-73.951443
+84Q337,Success Academy Charter School - Rosedale,Queens,"147-65 249 Street, Queens, NY 11422","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.655803,-73.738792
+84K752,Success Academy Charter School - Sheepshead Bay,Brooklyn,"3000 Avenue X, Brooklyn, NY 11235","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.594124,-73.937696
+84Q374,Success Academy Charter School - South Jamaica,Queens,"120-27 141 Street, Queens, NY 11436","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.675938,-73.800076
+84Q339,Success Academy Charter School - Springfield Gardens - New York 6,Queens,"132-55 Ridgedale Street, Queens, NY 11413","K, 1, 2, 3, 4, 5, 6, 7, 8, Special Ed",K–8,K–8,40.68173,-73.753429
+84M174,Success Academy Charter School - Union Square,Manhattan,"40 Irving Place, Manhattan, NY 10003","K, 1, 2, 3, 4, 5, Special Ed",K–5,Elementary School,40.735494,-73.987659
+84M523,Success Academy Charter School - Upper West,Manhattan,"145 West 84 Street, Manhattan, NY 10024","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.785803,-73.974614
+84M265,Success Academy Charter School - Washington Heights,Manhattan,"701 Fort Washington Avenue, Manhattan, NY 10040","K, 1, 2, 3, 4, 5, 6, 7, Special Ed",K–7,K–8,40.857801,-73.9351
+84K182,Success Academy Charter School - Williamsburg,Brooklyn,"183 South 3 Street, Brooklyn, NY 11211","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.711704,-73.960275
+84X638,Success Academy Charter School – Bronx 5 Upper,Bronx,"101 East 150 Street, Bronx, NY 10451","K, 1, 2, 3, 4, Special Ed",K–4,Elementary School,40.820860,-73.929010
+84Q518,Success Academy Charter School – NYC 17,Queens,"58-25 Catalpa Avenue, Queens, NY 11385","K, 1",K–1,Elementary School,40.702115,-73.902328
+84K730,Summit Academy Charter School,Brooklyn,"27 Huntington Street, Brooklyn, NY 11231","6, 7, 8, 9, 10, 11, 12",6–12,Middle & High School,40.677564,-74.005166
+84X488,The Equality Charter School,Bronx,"4140 Hutchinson River Parkway East, Bronx, NY 10475","K, 1, 2, 3, 6, 7, 8, 9, 10, 11, 12, Special Ed",K–12,K–12,40.864145,-73.823639
+84M430,The Equity Project Charter School,Manhattan,"153 Sherman Avenue, Manhattan, NY 10034","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.864300,-73.922980
+84K648,Uncommon Bed-Stuy East Charter School NYC,Brooklyn,"800 Gates Avenue, Brooklyn, NY 11221","5, 6, 7, 8, 9",5–9,Middle & High School,40.68832,-73.932275
+84K517,Uncommon Bed-Stuy West Charter School NYC,Brooklyn,"141 Macon Street, Brooklyn, NY 11216","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.681572,-73.945446
+84K775,Uncommon Brownsville North Charter School NYC,Brooklyn,"51 Christopher Avenue, Brooklyn, NY 11212","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.672462,-73.906552
+84K711,Uncommon Brownsville South Charter School NYC,Brooklyn,"985 Rockaway Avenue, Brooklyn, NY 11212","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.656068,-73.907245
+84K724,Uncommon Canarsie Charter School NYC,Brooklyn,"1070 East 104 Street, Brooklyn, NY 11236","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.644203,-73.892264
+84K777,Uncommon Crown Heights Charter School NYC,Brooklyn,"1137 Herkimer Street, Brooklyn, NY 11233","K, 1, 2, 3, 4, 5, 6, 7, 8, 9",K–9,K–12,40.677805,-73.915843
+84K593,Uncommon Excellence Boys Charter School NYC,Brooklyn,"225 Patchen Avenue, Brooklyn, NY 11233","K, 1, 2, 3, 4, 5, 6, 7, 8, 9",K–9,K–12,40.683447,-73.925846
+84K712,Uncommon Excellence Girls Charter School NYC,Brooklyn,"795 Madison Street, Brooklyn, NY 11221","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.688122,-73.924377
+84K608,Uncommon Kings Charter School NYC,Brooklyn,"1084 Lenox Road, Brooklyn, NY 11212","K, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",K–12,K–12,40.658295,-73.920109
+84K355,Uncommon Williamsburg Charter School NYC,Brooklyn,"157 Wilson Street, Brooklyn, NY 11211","4, 5, 6, 7, 8",4–8,K–8,40.706023,-73.961476
+84X539,United Charter High School for Advanced Math and Science,Bronx,"99 Terrace View Avenue, Bronx, NY 10463","9, 10, 11, 12",9–12,High School,40.877105,-73.912256
+84X202,United Charter High School for Advanced Math and Science II,Bronx,"900 Tinton Avenue, Bronx, NY 10456","9, 10, 11, 12, Special Ed",9–12,High School,40.821675,-73.903546
+84K738,United Charter High School for Advanced Math and Science III,Brooklyn,"3000 Avenue X, Brooklyn, NY 11235","9, 10, 11, 12",9–12,High School,40.594124,-73.937696
+84Q320,United Charter High School for Advanced Math and Science IV,Queens,"156-10 Baisley Boulevard, Queens, NY 11434","9, 10, 11, 12, Special Ed",9–12,High School,40.675633,-73.783342
+84X553,United Charter High School for the Humanities,Bronx,"99 Terrace View Avenue, Bronx, NY 10463","9, 10, 11, 12, Special Ed",9–12,High School,40.877105,-73.912256
+84X208,United Charter High School for the Humanities II,Bronx,"900 Tinton Avenue, Bronx, NY 10456","9, 10, 11, 12, Special Ed",9–12,High School,40.821675,-73.903546
+84Q373,United Charter High School for the Humanities IV,Queens,"100-00 Beach Channel Drive, Queens, NY 11694","9, 10, 11, 12",9–12,High School,40.586066,-73.822624
+84K757,Unity Preparatory Charter School of Brooklyn,Brooklyn,"432 Monroe Street, Brooklyn, NY 11221","6, 7, 8, 9, 10, 11, 12",6–12,Middle & High School,40.686592,-73.940747
+84X393,University Prep Charter High School,Bronx,"600 Saint Ann's Avenue, Bronx, NY 10455","9, 10, 11, 12",9–12,High School,40.815498,-73.91224
+84X615,University Prep Charter Middle School,Bronx,"470 Jackson Avenue, Bronx, NY 10455","5, 6, 7, 8",5–8,Middle School,40.811162,-73.909804
+84X597,Urban Assembly Charter School for Computer Science,Bronx,"447 Wales Avenue, Bronx, NY 10455","9, 10, 11, 12",9–12,High School,40.810430,-73.908420
+84K417,Urban Dove Team Charter School,Brooklyn,"1256 East 21 Street, Brooklyn, NY 11210","10, 11, 12",10–12,High School,40.622443,-73.955040
+84X610,Urban Dove Team Charter School II,Bronx,"671 Prospect Avenue, Bronx, NY 10455","10, 11, 12",10–12,High School,40.815681,-73.903616
+84Q428,Urban Dove Team Charter School III,Queens,"31-20 37 Street, Queens, NY 11103","10, 11, 12",10–12,High School,40.761601,-73.919478
+84M424,Urban Dove Team Charter School IV,Manhattan,"230 East 123 Street, Manhattan, NY 10035","10, 11, 12",10–12,High School,40.801540,-73.935290
+84K979,Urban Dove Team Charter School V,Brooklyn,"181 Suydam Street, Brooklyn, NY 11221",10,10,High School,40.699937,-73.926165
+84Q387,Valence College Preparatory Charter School,Queens,"97-29 64 Road, Queens, NY 11374","5, 6, 7, 8",5–8,Middle School,40.729725,-73.858606
+84Q304,VOICE Charter School of New York,Queens,"36-24 12 Street, Queens, NY 11106","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.760376,-73.939425
+84M338,WHIN Music Community Charter School,Manhattan,"528 West 162 Street, Manhattan, NY 10032","K, 1, 2, 3, 4, 5, 6, 7, 8",K–8,K–8,40.836430,-73.941398
+84X633,Wildflower New York Charter School,Bronx,"1332 Fulton Avenue, Bronx, NY 10456","Pre-K, K, 1, 2, 3, 4, 5, Special Ed",Pre-K–5,Elementary School,40.832991,-73.902497
+84K473,Williamsburg Charter High School,Brooklyn,"198 Varet Street, Brooklyn, NY 11206","9, 10, 11, 12",9–12,High School,40.703695,-73.935967
+84X631,Zeta Charter School – Mount Eden,Bronx,"1325 Jerome Avenue, Bronx, NY 10452","Pre-K, K, 1, 2, 3, 4, 5, 6",Pre-K–6,Elementary School,40.838620,-73.919275
+84Q436,Zeta Charter School – Queens 2,Queens,"133-50 41 Avenue, Queens, NY 11355","K, 1",K–1,Elementary School,40.757676,-73.830148
+84Q434,Zeta Charter School – Queens Elmhurst,Queens,"55-30 Junction Boulevard, Queens, NY 11373","K, 1, 2",K–2,Elementary School,40.73786,-73.866348
+84Q433,Zeta Charter School – Queens Jamaica,Queens,"159-26 Jamaica Avenue, Queens, NY 11432","K, 1, 2",K–2,Elementary School,40.703119,-73.799373
+84X632,Zeta Charter School – Tremont Park,Bronx,"1910 Arthur Avenue, Bronx, NY 10457","Pre-K, K, 1, 2, 3, 4, 5, 6",Pre-K–6,Elementary School,40.845459,-73.893016
+84M373,Zeta Charter Schools - Inwood,Manhattan,"401 West 218 Street, Manhattan, NY 10034","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8, 9",Pre-K–9,K–12,40.870830,-73.912200
+84X609,Zeta Charter Schools - South Bronx,Bronx,"425 Westchester Avenue, Bronx, NY 10455","Pre-K, K, 1, 2, 3, 4, 5, 6, 7, 8, 9",Pre-K–9,K–12,40.816760,-73.915660
