@@ -67,9 +67,9 @@ available for future projects. Never edit it.
 
 ## Step 2 Build the Map
 
-### Using the coordinates, build a map that plots all of the schools in the list.
-### Support a hover state that shows the school name for desktop only. If there’s more than one school at the location, show all school names on hover and show each one in a collapsed view inside the panel.
-### Flag any schools that you were unable to plot in the map.
+Using the coordinates, build a map that plots all of the schools in the list.
+Support a hover state that shows the school name for desktop only. If there’s more than one school at the location, show all school names on hover and show each one in a collapsed view inside the panel.
+Flag any schools that you were unable to plot in the map.
 
 ## Step 3 Build the Panel
 
