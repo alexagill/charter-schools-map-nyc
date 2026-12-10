@@ -10,7 +10,7 @@ Grade levels available
 
 Do not add other data to the map without asking first
 
-The map will support light filtering by borough and grade levels available at the school.
+The map will support light filtering by borough and grade levels available at the school, plus a search on school name (e.g. "Success Academy" shows only schools with that in their name).
 
 ## The Map
 Use a free mapping tool like OpenStreetMap so that anyone can open the file from github and view the map. Logins, authentication, or API keys should not be required.
@@ -90,6 +90,11 @@ If a field is missing show ‘Information not available’ in it’s place in th
 
 ## #Add a filter option for desktop and mobile as described above. 
 Applying the filters should update the map to only show schools that meet the selected criteria.
+- School name search: case- and punctuation-insensitive, matches the words anywhere in the name.
+- Borough: checkboxes for the five boroughs.
+- Grades: grade-band checkboxes (Pre-K, Elementary K–5, Middle 6–8, High 9–12); a school matches a band if it serves any grade in it.
+- Options within one filter combine with OR; different filters combine with AND.
+- Desktop applies changes immediately and offers a "Zoom to results" button; mobile zooms to the results when the user taps "Show N schools".
 
 # Completion State
 

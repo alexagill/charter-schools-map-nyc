@@ -6,17 +6,27 @@
   <title>NYC Charter Schools Map</title>
   <meta name="description" content="Map of every charter school in New York City, with location and grades served.">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
   <style>
     :root {
-      --ink: #1f2933;
+      --navy: #14213d;
+      --navy-soft: #2a3a5e;
+      --yellow: #f5b700;
+      --yellow-soft: #fde68a;
+      --ink: #1b2333;
       --muted: #5f6b7a;
-      --line: #dde2e8;
+      --quiet: #8a94a3;
+      --line: #e6e9ee;
+      --control-line: #c9d0d8;
+      --hover: #f3f5f8;
       --bg: #ffffff;
-      --dot: #c2410c;
-      --dot-ring: #ffffff;
-      --dot-selected: #1d4ed8;
       --warn-bg: #fff4e5;
       --warn-line: #f0b25a;
+      --radius: 12px;
+      --shadow: 0 8px 28px rgba(20, 33, 61, 0.18);
+      --display: "Fraunces", Georgia, "Times New Roman", serif;
     }
     * { box-sizing: border-box; }
     html, body { height: 100%; margin: 0; }
@@ -25,19 +35,193 @@
       flex-direction: column;
       background: var(--bg);
       color: var(--ink);
-      font: 15px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    button, input { font: inherit; color: inherit; }
+    :focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+
+    /* Header: navy band with the title, filter status (only when filtering), and icon buttons */
+    /* A grid, not a wrapping row, so the icons always stay on the title's line. */
+    header {
+      position: relative;
+      z-index: 1200; /* popovers open above the map */
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      grid-template-areas: "title status icons";
+      align-items: center;
+      gap: 2px 14px;
+      padding: 12px 16px;
+      background: var(--navy);
+      color: #fff;
+    }
+    header :focus-visible { outline-color: var(--yellow); }
+    header h1 {
+      grid-area: title;
+      min-width: 0;
+      margin: 0;
+      font-family: var(--display);
+      font-size: 23px;
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+    #filter-status { grid-area: status; color: rgba(255, 255, 255, 0.75); font-size: 14px; }
+    #filter-status[hidden] { display: none; }
+    #filter-status .link-button { color: var(--yellow); }
+    .header-icons { grid-area: icons; display: flex; gap: 8px; }
+    .icon-button {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      padding: 0;
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+      border-radius: 50%;
+      background: transparent;
+      color: #fff;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .icon-button:hover, .icon-button[aria-expanded="true"] { border-color: #fff; background: rgba(255, 255, 255, 0.1); }
+    .icon-button.active { background: var(--yellow); border-color: var(--yellow); color: var(--navy); }
+    #info-button { font: italic 700 17px/1 var(--display); }
+    .filter-badge {
+      position: absolute;
+      top: -6px;
+      right: -6px;
+      min-width: 19px;
+      height: 19px;
+      padding: 0 5px;
+      border: 2px solid var(--navy);
+      border-radius: 10px;
+      background: #fff;
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 800;
+      line-height: 15px;
+      text-align: center;
+    }
+    .filter-badge[hidden] { display: none; }
+
+    .link-button {
+      padding: 0 4px;
+      border: 0;
+      background: none;
+      color: var(--navy);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      cursor: pointer;
     }
 
-    header {
-      display: flex;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 4px 12px;
-      padding: 12px 16px;
-      border-bottom: 1px solid var(--line);
+    .popover {
+      position: absolute;
+      top: calc(100% + 8px);
+      right: 16px;
+      width: 340px;
+      max-width: calc(100vw - 32px);
+      border-radius: var(--radius);
+      background: var(--bg);
+      color: var(--ink);
+      box-shadow: var(--shadow);
+      animation: pop-in 0.16s ease-out;
     }
-    header h1 { margin: 0; font-size: 20px; }
-    header .count { color: var(--muted); }
+    .popover[hidden] { display: none; }
+    @keyframes pop-in { from { opacity: 0; transform: translateY(-6px); } }
+
+    #info-box { padding: 14px 16px; font-size: 13px; }
+    #info-box p { margin: 0 0 8px; }
+    #info-box p:last-child { margin-bottom: 0; color: var(--muted); }
+    #info-box a { color: var(--navy); }
+
+    /* Search & filter: a dropdown under the icon on desktop, a full-page menu on mobile */
+    #filter-panel { display: flex; flex-direction: column; max-height: calc(100vh - 80px); margin: 0; }
+    #filter-panel[hidden] { display: none; }
+    .filter-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px 4px;
+    }
+    .filter-head h2 { margin: 0; font-family: var(--display); font-size: 19px; font-weight: 700; outline: none; }
+    .close-x {
+      width: 32px;
+      height: 32px;
+      margin-right: -6px;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      font-size: 24px;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .close-x:hover { background: var(--hover); }
+    .filter-body { padding: 8px 16px 4px; overflow-y: auto; }
+    .filter-body fieldset { margin: 0 0 12px; padding: 0; border: 0; }
+    .filter-body legend {
+      margin-bottom: 2px;
+      padding: 0;
+      color: var(--quiet);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .search-input {
+      width: 100%;
+      height: 40px;
+      margin-bottom: 14px;
+      padding: 0 12px;
+      border: 1.5px solid var(--control-line);
+      border-radius: 10px;
+      background: var(--bg);
+    }
+    .search-input:focus { outline: none; border-color: var(--navy); box-shadow: 0 0 0 3px rgba(20, 33, 61, 0.15); }
+    .option {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 8px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .option:hover { background: var(--hover); }
+    .option input { width: 18px; height: 18px; margin: 0; accent-color: var(--navy); }
+    .filter-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 16px 14px;
+      border-top: 1px solid var(--line);
+    }
+    .control-button {
+      height: 36px;
+      padding: 0 14px;
+      border: 0;
+      border-radius: 10px;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .control-button:hover { background: var(--navy-soft); }
+    .control-button:disabled { opacity: 0.35; cursor: default; background: var(--navy); }
+    .primary-button {
+      flex: 1;
+      height: 48px;
+      border: 0;
+      border-radius: 12px;
+      background: var(--navy);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .mobile-only { display: none !important; }
 
     #plot-warning {
       display: none;
@@ -52,6 +236,92 @@
     #map-wrap { position: relative; flex: 1; min-width: 0; }
     #map { position: absolute; inset: 0; }
 
+    /* Zoom buttons, restyled to match */
+    .leaflet-touch .leaflet-bar { border: 0; border-radius: 10px; box-shadow: 0 2px 10px rgba(20, 33, 61, 0.18); overflow: hidden; }
+    .leaflet-touch .leaflet-bar a { color: var(--navy); }
+
+    #no-results {
+      position: absolute;
+      top: 16px;
+      left: 50%;
+      z-index: 1050;
+      transform: translateX(-50%);
+      width: max-content;
+      max-width: calc(100% - 32px);
+      padding: 10px 14px;
+      border-radius: var(--radius);
+      background: var(--bg);
+      box-shadow: var(--shadow);
+    }
+    #no-results[hidden] { display: none; }
+
+    /* Compact map credits: a small © in the corner that expands on click */
+    .map-credits { display: flex; align-items: flex-end; gap: 4px; margin: 0 6px 6px 0 !important; }
+    .map-credits button {
+      flex: none;
+      width: 22px;
+      height: 22px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--muted);
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .map-credits-text {
+      max-width: min(300px, calc(100vw - 60px));
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.92);
+      font-size: 11px;
+      line-height: 1.35;
+    }
+    .map-credits-text[hidden] { display: none; }
+
+    /* School dots: school-bus yellow with a navy outline; the selected one turns navy with a yellow halo */
+    .school-dot {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--yellow);
+      border: 2px solid var(--navy);
+      box-shadow: 0 1px 3px rgba(20, 33, 61, 0.35);
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 800;
+      line-height: 1;
+      transition: transform 0.12s, box-shadow 0.12s;
+    }
+    .leaflet-marker-icon:hover .school-dot,
+    .leaflet-marker-icon:focus-visible .school-dot { transform: scale(1.25); }
+    .leaflet-marker-icon:focus-visible { outline: none; }
+    .leaflet-marker-icon.selected .school-dot {
+      background: var(--navy);
+      color: var(--yellow);
+      transform: scale(1.3);
+      box-shadow: 0 0 0 4px rgba(245, 183, 0, 0.6), 0 2px 6px rgba(20, 33, 61, 0.4);
+    }
+    .leaflet-marker-icon.selected { z-index: 1000 !important; }
+
+    .leaflet-tooltip.school-tip {
+      width: max-content;
+      max-width: 280px;
+      padding: 6px 10px;
+      border: 0;
+      border-radius: 8px;
+      background: var(--navy);
+      color: #fff;
+      font-size: 13px;
+      white-space: normal;
+      box-shadow: 0 4px 14px rgba(20, 33, 61, 0.3);
+    }
+    .leaflet-tooltip-top.school-tip::before { border-top-color: var(--navy); }
+    .school-tip ul { margin: 2px 0 0; padding-left: 16px; }
+
     /* Details panel: a column to the right of the map on desktop, a sheet from the bottom on mobile */
     #panel {
       flex: 0 0 360px;
@@ -64,14 +334,43 @@
     .panel-head {
       position: sticky;
       top: 0;
+      z-index: 1;
       display: flex;
       align-items: flex-start;
       gap: 12px;
-      padding: 16px 16px 8px;
+      padding: 18px 16px 10px;
       background: var(--bg);
     }
-    #panel-title { flex: 1; margin: 0; font-size: 22px; font-weight: 700; line-height: 1.25; }
-    #panel-title.group-title { font-size: 15px; font-weight: 600; color: var(--muted); padding-top: 4px; }
+    .panel-heading { flex: 1; min-width: 0; }
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 8px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--yellow);
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .eyebrow[hidden] { display: none; }
+    #panel-title {
+      margin: 0;
+      font-family: var(--display);
+      font-size: 25px;
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+    #panel-title.group-title {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--quiet);
+    }
     #panel-close {
       flex: none;
       width: 36px;
@@ -85,21 +384,89 @@
       line-height: 1;
       cursor: pointer;
     }
-    #panel-close:hover, #panel-close:focus-visible { background: #eef1f4; }
-    #panel-body { padding: 0 16px 16px; }
+    #panel-close:hover { background: var(--hover); }
+    #panel-body { padding: 0 16px 18px; }
 
     .fields { margin: 0; }
-    .fields div { padding: 10px 0; border-top: 1px solid var(--line); }
-    .fields dt { font-size: 12px; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; color: var(--muted); }
-    .fields dd { margin: 2px 0 0; }
+    .fields div { padding: 12px 0; border-top: 1px solid var(--line); }
+    .fields dt { color: var(--quiet); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+    .fields dd { margin: 3px 0 0; font-size: 16px; }
     .fields .na { color: var(--muted); font-style: italic; }
+    .chip {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 9px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      vertical-align: 1px;
+    }
 
     .school-group { border-top: 1px solid var(--line); }
     .school-group:last-child { border-bottom: 1px solid var(--line); }
-    .school-group summary { padding: 12px 0; font-size: 18px; font-weight: 700; line-height: 1.3; cursor: pointer; }
-    .school-group .fields { padding-left: 18px; padding-bottom: 8px; }
+    .school-group summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 0;
+      font-family: var(--display);
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.25;
+      list-style: none;
+      cursor: pointer;
+    }
+    .school-group summary::-webkit-details-marker { display: none; }
+    .school-group summary::after {
+      content: "";
+      flex: none;
+      width: 8px;
+      height: 8px;
+      margin-right: 4px;
+      border-right: 2px solid var(--navy);
+      border-bottom: 2px solid var(--navy);
+      transform: rotate(45deg) translateY(-3px);
+      transition: transform 0.15s;
+    }
+    .school-group[open] summary::after { transform: rotate(-135deg) translateY(-3px); }
+    .school-group .fields { padding-bottom: 8px; }
 
     @media (max-width: 767px) {
+      .desktop-only { display: none !important; }
+      .mobile-only { display: revert !important; }
+      header {
+        grid-template-columns: 1fr auto;
+        grid-template-areas: "title icons" "status status";
+        column-gap: 10px;
+        padding: 10px 16px;
+      }
+      header h1 { font-size: 21px; }
+      .header-icons { gap: 6px; }
+      .icon-button { width: 36px; height: 36px; }
+
+      #filter-panel {
+        position: fixed;
+        inset: 0;
+        z-index: 3000;
+        width: auto;
+        max-width: none;
+        max-height: none;
+        border-radius: 0;
+        box-shadow: none;
+        animation: none;
+      }
+      .filter-head { padding: 14px 16px; border-bottom: 1px solid var(--line); }
+      .filter-head h2 { font-size: 21px; }
+      .filter-body { flex: 1; padding: 16px; }
+      .filter-body fieldset { margin-bottom: 20px; }
+      .filter-body legend { margin-bottom: 6px; }
+      .search-input { margin-bottom: 20px; }
+      .option { padding: 8px; }
+      .filter-foot { padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); }
+
       #panel {
         position: absolute;
         left: 0;
@@ -108,92 +475,86 @@
         z-index: 1100; /* above the map's zoom buttons */
         max-height: 55%;
         border-left: 0;
-        border-radius: 14px 14px 0 0;
-        box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.2);
-        animation: slide-up 0.2s ease-out;
+        border-radius: 18px 18px 0 0;
+        box-shadow: 0 -6px 24px rgba(20, 33, 61, 0.22);
+        animation: slide-up 0.22s ease-out;
       }
-      .panel-head { border-radius: 14px 14px 0 0; }
+      .panel-head { padding-top: 22px; border-radius: 18px 18px 0 0; }
+      /* A small grab bar so the sheet reads as one */
+      .panel-head::before {
+        content: "";
+        position: absolute;
+        top: 8px;
+        left: 50%;
+        width: 36px;
+        height: 4px;
+        margin-left: -18px;
+        border-radius: 2px;
+        background: var(--control-line);
+      }
     }
     @keyframes slide-up { from { transform: translateY(100%); } }
-    @media (prefers-reduced-motion: reduce) { #panel { animation: none; } }
-
-    /* School dots */
-    .school-dot {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      background: var(--dot);
-      border: 2px solid var(--dot-ring);
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
-      color: #fff;
-      font-size: 11px;
-      font-weight: 700;
-      line-height: 1;
-      transition: transform 0.1s;
+    @media (prefers-reduced-motion: reduce) {
+      #panel, .popover { animation: none; }
+      .school-dot, .school-group summary::after { transition: none; }
     }
-    .leaflet-marker-icon:hover .school-dot,
-    .leaflet-marker-icon:focus-visible .school-dot { transform: scale(1.25); }
-    .leaflet-marker-icon.selected .school-dot { background: var(--dot-selected); transform: scale(1.3); }
-    .leaflet-marker-icon.selected { z-index: 1000 !important; }
-
-    .leaflet-tooltip.school-tip { font-size: 13px; width: max-content; max-width: 280px; white-space: normal; }
-    .school-tip ul { margin: 0; padding-left: 16px; }
-
-    /* Source info: an (i) button in the header that opens a small box */
-    header { position: relative; }
-    #info-button {
-      align-self: center;
-      margin-left: auto;
-      width: 28px;
-      height: 28px;
-      border: 1.5px solid var(--muted);
-      border-radius: 50%;
-      background: transparent;
-      color: var(--muted);
-      font: italic 700 15px/1 Georgia, "Times New Roman", serif;
-      cursor: pointer;
-    }
-    #info-button:hover, #info-button[aria-expanded="true"] { color: var(--ink); border-color: var(--ink); }
-    #info-box {
-      position: absolute;
-      top: calc(100% + 4px);
-      right: 16px;
-      z-index: 1200;
-      width: 340px;
-      max-width: calc(100vw - 32px);
-      padding: 12px 14px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--bg);
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
-      font-size: 13px;
-    }
-    #info-box[hidden] { display: none; }
-    #info-box p { margin: 0 0 8px; }
-    #info-box p:last-child { margin-bottom: 0; color: var(--muted); }
   </style>
 </head>
 <body>
   <header>
     <h1>NYC Charter Schools</h1>
-    <span class="count" id="count"></span>
-    <button id="info-button" type="button" aria-label="About this data" aria-expanded="false" aria-controls="info-box">i</button>
-    <div id="info-box" hidden>
+    <span id="filter-status" aria-live="polite" hidden>
+      <span id="filter-count"></span> &middot; <button id="clear-all" class="link-button" type="button">Clear filters</button>
+    </span>
+    <div class="header-icons">
+      <button id="filter-button" class="icon-button" type="button" aria-label="Search and filter schools" aria-expanded="false" aria-controls="filter-panel">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18"/>
+          <circle cx="8" cy="6" r="2.2" fill="currentColor"/>
+          <circle cx="16" cy="12" r="2.2" fill="currentColor"/>
+          <circle cx="10" cy="18" r="2.2" fill="currentColor"/>
+        </svg>
+        <span class="filter-badge" id="filter-badge" hidden></span>
+      </button>
+      <button id="info-button" class="icon-button" type="button" aria-label="About this data" aria-expanded="false" aria-controls="info-box">i</button>
+    </div>
+
+    <form id="filter-panel" class="popover" role="dialog" aria-labelledby="filter-title" hidden>
+      <div class="filter-head">
+        <h2 id="filter-title" tabindex="-1">Search &amp; filter</h2>
+        <button id="filter-close" class="close-x desktop-only" type="button" aria-label="Close search and filter">&times;</button>
+        <button id="filter-cancel" class="link-button mobile-only" type="button">Cancel</button>
+      </div>
+      <div class="filter-body">
+        <input id="search" class="search-input" type="search" placeholder="Search school name" aria-label="Search school name" autocomplete="off" enterkeyhint="search">
+        <fieldset data-filter="boroughs"><legend>Borough</legend></fieldset>
+        <fieldset data-filter="bands"><legend>Grades</legend></fieldset>
+      </div>
+      <div class="filter-foot">
+        <button id="filter-clear" class="link-button" type="button">Clear all</button>
+        <button id="zoom-results" class="control-button desktop-only" type="button" disabled>Zoom to results</button>
+        <button id="filter-apply" class="primary-button mobile-only" type="submit">Show schools</button>
+      </div>
+    </form>
+
+    <div id="info-box" class="popover" hidden>
       <p><strong>Source:</strong> NYC Department of Education school data. Some details may have changed since the data was published.</p>
       <p>Map tiles &copy; <a href="https://www.esri.com">Esri</a> &mdash; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, and the GIS user community. Built with <a href="https://leafletjs.com">Leaflet</a>.</p>
     </div>
   </header>
+
   <div id="plot-warning" role="alert"></div>
   <main>
     <div id="map-wrap">
       <div id="map" aria-label="Map of NYC charter schools"></div>
+      <div id="no-results" role="status" hidden>No schools match your filters. <button class="link-button" type="button" id="no-results-clear">Clear filters</button></div>
     </div>
     <aside id="panel" hidden tabindex="-1" aria-labelledby="panel-title">
       <div class="panel-head">
-        <h2 id="panel-title"></h2>
+        <div class="panel-heading">
+          <span class="eyebrow" id="panel-eyebrow" hidden></span>
+          <h2 id="panel-title"></h2>
+        </div>
         <button id="panel-close" type="button" aria-label="Close school details">&times;</button>
       </div>
       <div id="panel-body"></div>
@@ -500,11 +861,27 @@
     // Rough box around the five boroughs, used to catch bad coordinates.
     const NYC_BOUNDS = { south: 40.47, north: 40.93, west: -74.27, east: -73.68 };
 
+    const BOROUGHS = ["Bronx", "Brooklyn", "Manhattan", "Queens", "Staten Island"];
+    // A school matches a band if it serves any grade in it.
+    const GRADE_BANDS = [
+      { id: "prek", label: "Pre-K", grades: ["Pre-K"] },
+      { id: "elementary", label: "Elementary (K–5)", grades: ["K", "1", "2", "3", "4", "5"] },
+      { id: "middle", label: "Middle (6–8)", grades: ["6", "7", "8"] },
+      { id: "high", label: "High (9–12)", grades: ["9", "10", "11", "12"] },
+    ];
+
     // Hover tooltips only on devices with a real mouse; phones and tablets use tap instead.
     const CAN_HOVER = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    const mobileQuery = window.matchMedia("(max-width: 767px)");
+    const isMobile = () => mobileQuery.matches;
 
     function escapeHtml(s) {
       return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    // Lowercase, drop accents and punctuation: "Brooklyn LAB" and "brooklyn-lab" both become "brooklyn lab".
+    function normalize(s) {
+      return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
     }
 
     // Split schools into ones we can place on the map and ones we can't.
@@ -515,7 +892,11 @@
       const lng = parseFloat(s.longitude);
       const inNyc = lat >= NYC_BOUNDS.south && lat <= NYC_BOUNDS.north && lng >= NYC_BOUNDS.west && lng <= NYC_BOUNDS.east;
       if (Number.isFinite(lat) && Number.isFinite(lng) && inNyc) {
-        plotted.push({ ...s, lat, lng });
+        plotted.push({
+          ...s, lat, lng,
+          searchName: normalize(s.school_name),
+          gradeSet: new Set(s.grades.split(",").map(g => g.trim())),
+        });
       } else {
         unplotted.push(s);
       }
@@ -529,9 +910,6 @@
       locations.get(key).schools.push(s);
     }
 
-    document.getElementById("count").textContent =
-      `${plotted.length} schools at ${locations.size} locations`;
-
     if (unplotted.length) {
       const warning = document.getElementById("plot-warning");
       warning.innerHTML = `<strong>${unplotted.length} school${unplotted.length === 1 ? "" : "s"} could not be placed on the map</strong> (missing or invalid coordinates): ` +
@@ -542,46 +920,67 @@
 
     // Esri's light gray map: free, no key, and (unlike OpenStreetMap's and CARTO's servers)
     // it loads when index.html is opened straight from disk.
-    const map = L.map("map", { zoomControl: true, minZoom: 9, maxZoom: 18 });
+    const map = L.map("map", { zoomControl: true, minZoom: 9, maxZoom: 18, attributionControl: false });
     const ESRI = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas";
     const tileOptions = { maxNativeZoom: 16, maxZoom: 18 };
-    // Tile credits must stay on the map; phones get a one-line version (full credits are in the info box).
-    const narrowScreen = window.matchMedia("(max-width: 767px)").matches;
-    if (narrowScreen) map.attributionControl.setPrefix(false);
-    L.tileLayer(`${ESRI}/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}`, {
-      ...tileOptions,
-      attribution: narrowScreen
-        ? '&copy; <a href="https://www.esri.com">Esri</a>, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-        : 'Tiles &copy; <a href="https://www.esri.com">Esri</a> &mdash; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, and the GIS user community',
-    }).addTo(map);
+    L.tileLayer(`${ESRI}/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}`, tileOptions).addTo(map);
     // Street and neighborhood names, drawn above the gray base.
     L.tileLayer(`${ESRI}/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}`, tileOptions).addTo(map);
+
+    // The tile providers require credits on the map; show them behind a small © button.
+    const MapCredits = L.Control.extend({
+      options: { position: "bottomright" },
+      onAdd() {
+        const box = L.DomUtil.create("div", "map-credits");
+        box.innerHTML = `
+          <div class="map-credits-text" id="map-credits-text" hidden>
+            Tiles &copy; <a href="https://www.esri.com">Esri</a> &mdash; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, and the GIS user community &middot; <a href="https://leafletjs.com">Leaflet</a>
+          </div>
+          <button type="button" aria-label="Map credits" aria-expanded="false" aria-controls="map-credits-text">&copy;</button>`;
+        const button = box.querySelector("button");
+        const text = box.querySelector(".map-credits-text");
+        button.addEventListener("click", () => {
+          text.hidden = !text.hidden;
+          button.setAttribute("aria-expanded", String(!text.hidden));
+        });
+        L.DomEvent.disableClickPropagation(box);
+        return box;
+      },
+    });
+    new MapCredits().addTo(map);
 
     // ----- Details panel -----
     const panel = document.getElementById("panel");
     const panelTitle = document.getElementById("panel-title");
     const panelBody = document.getElementById("panel-body");
-    const isMobile = () => window.matchMedia("(max-width: 767px)").matches;
     const NOT_AVAILABLE = '<span class="na">Information not available</span>';
 
-    function field(label, value) {
-      return `<div><dt>${label}</dt><dd>${value ? escapeHtml(value) : NOT_AVAILABLE}</dd></div>`;
+    const panelEyebrow = document.getElementById("panel-eyebrow");
+
+    function field(label, html) {
+      return `<div><dt>${label}</dt><dd>${html || NOT_AVAILABLE}</dd></div>`;
     }
 
-    // "Elementary School, K–5": level first, then range.
+    // Level first, then the range as a chip: "Elementary School [K–5]".
     function gradesServed(s) {
-      return [s.school_level, s.grade_range].filter(Boolean).join(", ");
+      const level = s.school_level ? escapeHtml(s.school_level) : "";
+      const range = s.grade_range ? `<span class="chip">${escapeHtml(s.grade_range)}</span>` : "";
+      return level && range ? `${level}${range}` : level || range;
     }
 
+    // The borough shows as the yellow label above the name; only fall back to a row when it's missing.
     function schoolFields(s) {
       return `<dl class="fields">
-        ${field("Borough", s.borough)}
-        ${field("Address", s.address)}
+        ${s.borough ? "" : field("Borough", "")}
+        ${field("Address", s.address && escapeHtml(s.address))}
         ${field("Grades served", gradesServed(s))}
       </dl>`;
     }
 
     function renderPanel(schools) {
+      const boroughs = [...new Set(schools.map(s => s.borough).filter(Boolean))];
+      panelEyebrow.textContent = boroughs.join(" · ");
+      panelEyebrow.hidden = boroughs.length === 0;
       if (schools.length === 1) {
         const s = schools[0];
         panelTitle.className = "";
@@ -621,7 +1020,7 @@
       marker.getElement()?.classList.add("selected");
 
       const wasHidden = panel.hidden;
-      renderPanel(marker.location.schools);
+      renderPanel(marker.visibleSchools);
       panel.hidden = false;
       panel.scrollTop = 0;
       if (wasHidden) map.invalidateSize({ pan: false }); // the map got narrower on desktop
@@ -640,6 +1039,243 @@
     }
 
     document.getElementById("panel-close").addEventListener("click", () => closePanel({ returnFocus: true }));
+
+    // ----- Dots -----
+    function makeIcon(count) {
+      const size = count > 1 ? 22 : 14;
+      return L.divIcon({
+        className: "",
+        html: `<div class="school-dot">${count > 1 ? count : ""}</div>`,
+        iconSize: [size, size],
+      });
+    }
+
+    // Leaflet rebuilds a dot's element when it's re-added or its icon changes; restore our extras.
+    function decorate(marker) {
+      const el = marker.getElement();
+      if (!el) return;
+      el.setAttribute("aria-label", marker.visibleSchools.map(s => s.school_name).join(", "));
+      el.classList.toggle("selected", marker === selectedMarker);
+    }
+
+    function updateTooltip(marker) {
+      if (!CAN_HOVER) return;
+      const schools = marker.visibleSchools;
+      const n = schools.length;
+      const html = n > 1
+        ? `<strong>${n} schools here</strong><ul>${schools.map(s => `<li>${escapeHtml(s.school_name)}</li>`).join("")}</ul>`
+        : escapeHtml(schools[0].school_name);
+      marker.unbindTooltip();
+      marker.bindTooltip(html, { direction: "top", offset: [0, n > 1 ? -11 : -7], className: "school-tip" });
+    }
+
+    const markers = [];
+    for (const loc of locations.values()) {
+      const marker = L.marker([loc.lat, loc.lng], {
+        icon: makeIcon(loc.schools.length),
+        title: "", // the tooltip shows names; avoid a second native browser tooltip
+        keyboard: true,
+        riseOnHover: true,
+      });
+      marker.location = loc;
+      marker.visibleSchools = loc.schools;
+      marker.shownCount = loc.schools.length;
+      marker.on("add", () => decorate(marker));
+      marker.on("click", () => selectMarker(marker)); // Leaflet also fires click on Enter for keyboard users
+      updateTooltip(marker);
+      marker.addTo(map);
+      markers.push(marker);
+    }
+
+    // Clicking empty map closes the panel (clicks on dots don't reach the map).
+    map.on("click", () => closePanel());
+
+    function zoomToResults() {
+      const shown = markers.filter(m => map.hasLayer(m));
+      if (!shown.length) return;
+      if (shown.length === 1) {
+        map.setView(shown[0].getLatLng(), 15);
+      } else {
+        map.fitBounds(L.featureGroup(shown).getBounds(), { padding: [30, 30], maxZoom: 15 });
+      }
+    }
+
+    // ----- Filters -----
+    const emptyFilters = () => ({ query: "", boroughs: new Set(), bands: new Set() });
+    const copyFilters = f => ({ query: f.query, boroughs: new Set(f.boroughs), bands: new Set(f.bands) });
+    let applied = emptyFilters();
+
+    const activeFilterCount = f => (normalize(f.query) ? 1 : 0) + f.boroughs.size + f.bands.size;
+
+    function matches(s, f) {
+      const words = normalize(f.query).split(" ").filter(Boolean);
+      if (words.some(w => !s.searchName.includes(w))) return false;
+      if (f.boroughs.size && !f.boroughs.has(s.borough)) return false;
+      if (f.bands.size) {
+        const bands = GRADE_BANDS.filter(b => f.bands.has(b.id));
+        if (!bands.some(b => b.grades.some(g => s.gradeSet.has(g)))) return false;
+      }
+      return true;
+    }
+
+    const countMatches = f => plotted.filter(s => matches(s, f)).length;
+    const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
+    // Checkbox lists for the search & filter menu.
+    const FILTER_OPTIONS = {
+      boroughs: BOROUGHS.map(b => ({ value: b, label: b })),
+      bands: GRADE_BANDS.map(b => ({ value: b.id, label: b.label })),
+    };
+    document.querySelectorAll("[data-filter]").forEach(container => {
+      const name = container.dataset.filter;
+      container.insertAdjacentHTML("beforeend", FILTER_OPTIONS[name].map(o =>
+        `<label class="option"><input type="checkbox" name="${name}" value="${escapeHtml(o.value)}"><span>${escapeHtml(o.label)}</span></label>`
+      ).join(""));
+    });
+
+    const filterPanel = document.getElementById("filter-panel");
+    const filterButton = document.getElementById("filter-button");
+    const searchInput = document.getElementById("search");
+    const zoomButton = document.getElementById("zoom-results");
+    const applyButton = document.getElementById("filter-apply");
+    const filterStatus = document.getElementById("filter-status");
+    const filterCount = document.getElementById("filter-count");
+    const filterBadge = document.getElementById("filter-badge");
+    const noResults = document.getElementById("no-results");
+
+    function showInControls(f) {
+      searchInput.value = f.query;
+      filterPanel.querySelectorAll('input[type="checkbox"]').forEach(box => {
+        box.checked = f[box.name].has(box.value);
+      });
+    }
+
+    function applyFilters() {
+      let shownSchools = 0;
+      for (const marker of markers) {
+        const visible = marker.location.schools.filter(s => matches(s, applied));
+        const changed = visible.length !== marker.visibleSchools.length;
+        marker.visibleSchools = visible;
+        shownSchools += visible.length;
+
+        if (!visible.length) {
+          if (map.hasLayer(marker)) marker.remove();
+          continue;
+        }
+        if (changed) {
+          if (visible.length !== marker.shownCount) {
+            marker.setIcon(makeIcon(visible.length));
+            marker.shownCount = visible.length;
+          }
+          updateTooltip(marker);
+        }
+        if (!map.hasLayer(marker)) marker.addTo(map);
+        decorate(marker);
+        if (changed && marker === selectedMarker) renderPanel(visible);
+      }
+      if (selectedMarker && !selectedMarker.visibleSchools.length) closePanel();
+
+      const active = activeFilterCount(applied);
+      filterStatus.hidden = active === 0;
+      filterCount.textContent = `Showing ${shownSchools} of ${plural(plotted.length, "school")}`;
+      filterBadge.textContent = active;
+      filterBadge.hidden = active === 0;
+      filterButton.classList.toggle("active", active > 0);
+      noResults.hidden = shownSchools > 0;
+      zoomButton.disabled = active === 0 || shownSchools === 0;
+    }
+
+    function setApplied(f) {
+      applied = f;
+      showInControls(f);
+      applyFilters();
+    }
+
+    // Desktop applies each change immediately. Mobile keeps a draft until "Show N schools".
+    let draft = emptyFilters();
+    const working = () => (isMobile() ? draft : applied);
+
+    function controlsChanged() {
+      if (isMobile()) {
+        applyButton.textContent = `Show ${plural(countMatches(draft), "school")}`;
+      } else {
+        applyFilters();
+      }
+    }
+
+    searchInput.addEventListener("input", () => {
+      working().query = searchInput.value;
+      controlsChanged();
+    });
+    filterPanel.addEventListener("change", e => {
+      const box = e.target;
+      if (box.type !== "checkbox") return;
+      box.checked ? working()[box.name].add(box.value) : working()[box.name].delete(box.value);
+      controlsChanged();
+    });
+    document.getElementById("filter-clear").addEventListener("click", () => {
+      if (isMobile()) {
+        draft = emptyFilters();
+        showInControls(draft);
+        controlsChanged();
+      } else {
+        setApplied(emptyFilters());
+      }
+    });
+
+    function openFilterPanel() {
+      setInfoOpen(false);
+      draft = copyFilters(applied);
+      showInControls(applied);
+      if (isMobile()) controlsChanged();
+      filterPanel.hidden = false;
+      filterButton.setAttribute("aria-expanded", "true");
+      if (isMobile()) document.getElementById("filter-title").focus();
+      else searchInput.focus();
+    }
+
+    function closeFilterPanel({ returnFocus = true } = {}) {
+      if (filterPanel.hidden) return;
+      filterPanel.hidden = true;
+      filterButton.setAttribute("aria-expanded", "false");
+      if (returnFocus) filterButton.focus();
+    }
+
+    filterButton.addEventListener("click", e => {
+      e.stopPropagation();
+      filterPanel.hidden ? openFilterPanel() : closeFilterPanel();
+    });
+    document.getElementById("filter-close").addEventListener("click", () => closeFilterPanel());
+    document.getElementById("filter-cancel").addEventListener("click", () => closeFilterPanel()); // draft is discarded
+
+    // "Show N schools" on mobile, or Enter in the search box: apply, close, and zoom to the results.
+    function submitFilters() {
+      if (isMobile()) setApplied(copyFilters(draft));
+      closeFilterPanel();
+      if (activeFilterCount(applied)) zoomToResults();
+    }
+    filterPanel.addEventListener("submit", e => {
+      e.preventDefault();
+      submitFilters();
+    });
+    // Handle Enter directly: on desktop the form's submit button is hidden, which can block Enter-to-submit.
+    searchInput.addEventListener("keydown", e => {
+      if (e.key !== "Enter") return;
+      e.preventDefault();
+      submitFilters();
+    });
+    zoomButton.addEventListener("click", () => {
+      closeFilterPanel();
+      zoomToResults();
+    });
+
+    // Switching between the desktop and mobile layouts mid-edit: start fresh from what's applied.
+    mobileQuery.addEventListener("change", () => closeFilterPanel({ returnFocus: false }));
+
+    const clearAll = () => setApplied(emptyFilters());
+    document.getElementById("clear-all").addEventListener("click", clearAll);
+    document.getElementById("no-results-clear").addEventListener("click", clearAll);
+
     // ----- Source info box -----
     const infoButton = document.getElementById("info-button");
     const infoBox = document.getElementById("info-box");
@@ -649,15 +1285,22 @@
     }
     infoButton.addEventListener("click", e => {
       e.stopPropagation();
+      closeFilterPanel({ returnFocus: false });
       setInfoOpen(infoBox.hidden);
     });
+
+    // Clicking elsewhere closes the info box and the desktop filter dropdown.
     document.addEventListener("click", e => {
       if (!infoBox.hidden && !infoBox.contains(e.target)) setInfoOpen(false);
+      if (!filterPanel.hidden && !isMobile() && !filterPanel.contains(e.target)) closeFilterPanel({ returnFocus: false });
     });
 
+    // Esc closes whatever is on top: filter menu, info box, then the details panel.
     document.addEventListener("keydown", e => {
       if (e.key !== "Escape") return;
-      if (!infoBox.hidden) {
+      if (!filterPanel.hidden) {
+        closeFilterPanel();
+      } else if (!infoBox.hidden) {
         setInfoOpen(false);
         infoButton.focus();
       } else {
@@ -665,39 +1308,7 @@
       }
     });
 
-    const markers = [];
-    for (const loc of locations.values()) {
-      const n = loc.schools.length;
-      const size = n > 1 ? 22 : 14;
-      const names = loc.schools.map(s => s.school_name);
-      const marker = L.marker([loc.lat, loc.lng], {
-        icon: L.divIcon({
-          className: "",
-          html: `<div class="school-dot">${n > 1 ? n : ""}</div>`,
-          iconSize: [size, size],
-        }),
-        title: "", // the tooltip shows names; avoid a second native browser tooltip
-        alt: names.join(", "),
-        keyboard: true,
-        riseOnHover: true,
-      });
-      marker.location = loc;
-
-      if (CAN_HOVER) {
-        const html = n > 1
-          ? `<strong>${n} schools here</strong><ul>${names.map(name => `<li>${escapeHtml(name)}</li>`).join("")}</ul>`
-          : escapeHtml(names[0]);
-        marker.bindTooltip(html, { direction: "top", offset: [0, -size / 2], className: "school-tip" });
-      }
-      marker.on("click", () => selectMarker(marker)); // Leaflet also fires click on Enter for keyboard users
-
-      marker.addTo(map);
-      markers.push(marker);
-    }
-
-    // Clicking empty map closes the panel (clicks on dots don't reach the map).
-    map.on("click", () => closePanel());
-
+    applyFilters();
     if (markers.length) {
       map.fitBounds(L.featureGroup(markers).getBounds(), { padding: [20, 20] });
     } else {
