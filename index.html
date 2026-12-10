@@ -142,18 +142,49 @@
     .leaflet-tooltip.school-tip { font-size: 13px; width: max-content; max-width: 280px; white-space: normal; }
     .school-tip ul { margin: 0; padding-left: 16px; }
 
-    footer {
-      padding: 6px 16px;
-      border-top: 1px solid var(--line);
+    /* Source info: an (i) button in the header that opens a small box */
+    header { position: relative; }
+    #info-button {
+      align-self: center;
+      margin-left: auto;
+      width: 28px;
+      height: 28px;
+      border: 1.5px solid var(--muted);
+      border-radius: 50%;
+      background: transparent;
       color: var(--muted);
-      font-size: 12px;
+      font: italic 700 15px/1 Georgia, "Times New Roman", serif;
+      cursor: pointer;
     }
+    #info-button:hover, #info-button[aria-expanded="true"] { color: var(--ink); border-color: var(--ink); }
+    #info-box {
+      position: absolute;
+      top: calc(100% + 4px);
+      right: 16px;
+      z-index: 1200;
+      width: 340px;
+      max-width: calc(100vw - 32px);
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--bg);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+      font-size: 13px;
+    }
+    #info-box[hidden] { display: none; }
+    #info-box p { margin: 0 0 8px; }
+    #info-box p:last-child { margin-bottom: 0; color: var(--muted); }
   </style>
 </head>
 <body>
   <header>
     <h1>NYC Charter Schools</h1>
     <span class="count" id="count"></span>
+    <button id="info-button" type="button" aria-label="About this data" aria-expanded="false" aria-controls="info-box">i</button>
+    <div id="info-box" hidden>
+      <p><strong>Source:</strong> NYC Department of Education school data. Some details may have changed since the data was published.</p>
+      <p>Map tiles &copy; <a href="https://www.esri.com">Esri</a> &mdash; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, and the GIS user community. Built with <a href="https://leafletjs.com">Leaflet</a>.</p>
+    </div>
   </header>
   <div id="plot-warning" role="alert"></div>
   <main>
@@ -168,7 +199,6 @@
       <div id="panel-body"></div>
     </aside>
   </main>
-  <footer>Source: NYC Department of Education school data. Some details may have changed since the data was published.</footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
   <script>
@@ -515,9 +545,14 @@
     const map = L.map("map", { zoomControl: true, minZoom: 9, maxZoom: 18 });
     const ESRI = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas";
     const tileOptions = { maxNativeZoom: 16, maxZoom: 18 };
+    // Tile credits must stay on the map; phones get a one-line version (full credits are in the info box).
+    const narrowScreen = window.matchMedia("(max-width: 767px)").matches;
+    if (narrowScreen) map.attributionControl.setPrefix(false);
     L.tileLayer(`${ESRI}/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}`, {
       ...tileOptions,
-      attribution: 'Tiles &copy; <a href="https://www.esri.com">Esri</a> &mdash; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, and the GIS user community',
+      attribution: narrowScreen
+        ? '&copy; <a href="https://www.esri.com">Esri</a>, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+        : 'Tiles &copy; <a href="https://www.esri.com">Esri</a> &mdash; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, and the GIS user community',
     }).addTo(map);
     // Street and neighborhood names, drawn above the gray base.
     L.tileLayer(`${ESRI}/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}`, tileOptions).addTo(map);
@@ -605,8 +640,29 @@
     }
 
     document.getElementById("panel-close").addEventListener("click", () => closePanel({ returnFocus: true }));
+    // ----- Source info box -----
+    const infoButton = document.getElementById("info-button");
+    const infoBox = document.getElementById("info-box");
+    function setInfoOpen(open) {
+      infoBox.hidden = !open;
+      infoButton.setAttribute("aria-expanded", String(open));
+    }
+    infoButton.addEventListener("click", e => {
+      e.stopPropagation();
+      setInfoOpen(infoBox.hidden);
+    });
+    document.addEventListener("click", e => {
+      if (!infoBox.hidden && !infoBox.contains(e.target)) setInfoOpen(false);
+    });
+
     document.addEventListener("keydown", e => {
-      if (e.key === "Escape") closePanel({ returnFocus: true });
+      if (e.key !== "Escape") return;
+      if (!infoBox.hidden) {
+        setInfoOpen(false);
+        infoButton.focus();
+      } else {
+        closePanel({ returnFocus: true });
+      }
     });
 
     const markers = [];
