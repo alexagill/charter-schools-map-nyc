@@ -86,7 +86,7 @@ School name: Bold, Largest font
 Borough
 School Address
 Grades Served
-If a field is missing show ‘Information not available’ in it’s place in the panel
+If a field is missing show ‘Information not available’ in its place in the panel
 
 ## Step 4 Build the Filters
 
@@ -108,3 +108,27 @@ This is complete when every school in the data appears on the map, the filters w
 An html file that can be opened by anyone with access to the github project
 a README 
 The cleaned CSV must live in the repo
+
+# Decisions Made During the Build
+The plan above is the original brief. These are the changes and judgment calls made along the way, and why.
+
+- **Switched to the current data file.** Inspection showed the original file was a 2017 snapshot (no school opened after 2017). We replaced it with the current DOE LCGMS file and kept both, unchanged, in `data/raw/`.
+- **Filled in missing coordinates by address.** The current file has no latitude or longitude. 181 schools reuse coordinates from the older file, matched by address. Only the remaining 107 were looked up with NYC GeoSearch. Results are saved in `data/school_coordinates.csv` so re-runs don't look them up again, and the script flags any match that needs a manual check.
+- **Borough comes from the school code.** The current file has no borough column, so the borough comes from the first letter of the DOE school code. One exception: Success Academy Bed-Stuy 2 is shown in Queens, because its current address, ZIP, and tax lot are all in Queens.
+- **Used each school's current grades.** We used `Grades` (grades served now) rather than `Grades Final` (planned grades). The one school with no `Grades` value falls back to `Grades Final`.
+- **School level comes from the grades.** The DOE's school-type labels often contradicted the grades listed, so each school's level is worked out from its grades instead. Levels are written as words ("Elementary & Middle School") so the panel reads cleanly as level, then range.
+- **Grade filter uses grade bands, not school level.** A school matches a band if it serves any grade in it, so a K–8 school appears for both Elementary and Middle. Filtering by level would have hidden schools that serve the grades a parent needs.
+- **Special education is not shown yet.** Its meaning in the DOE data needs confirming, and showing it on only some schools could imply the others don't serve students with disabilities. It stays in the cleaned data for later.
+- **Added search by school name.** It wasn't in the original plan, but it's the fastest way to find a known school or network (e.g. "Success Academy").
+- **Used Esri map tiles instead of OpenStreetMap's.** OpenStreetMap's and CARTO's tile servers block pages opened directly from a file. Esri's light gray map is free, needs no key, and works both locally and on GitHub Pages. Its required credits sit behind a small © on the map.
+- **Moved controls into header icons.** Filters and the source note sit behind icons, so the map gets the most space, especially on phones. The match count appears only while filtering, next to a "Clear filters" link.
+- **Gave the map a visual identity.** Navy and school-bus yellow, with the Fraunces typeface for titles and school names, so the map reads as a finished tool for parents rather than a default template.
+- **Published with GitHub Actions.** GitHub Pages required a workflow, so `.github/workflows/pages.yml` republishes the site on every push.
+
+# Out of Scope / Future
+Deliberately left out of this version:
+
+- **More school details in the panel**, such as principal name, enrollment, and contact information.
+- **Filtering by school size.** This was in the original plan, but it was dropped because no enrollment data source is available yet.
+- **Nearest public transportation**, such as the closest subway lines and stations.
+- **Special education information**, once the DOE's "SE" code is confirmed with families and the wording is settled.
