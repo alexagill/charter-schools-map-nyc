@@ -126,7 +126,7 @@ def school_level(grades):
         return "Middle School" if hi <= 8 else "Middle & High School"
     if hi <= 6:
         return "Elementary School"
-    return "K–8" if hi <= 8 else "K–12"
+    return "Elementary & Middle School" if hi <= 8 else "Elementary through High School"
 
 
 def load_old_coordinates():
