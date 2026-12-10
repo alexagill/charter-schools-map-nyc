@@ -34,13 +34,12 @@ The map includes the **288 charter schools** in the five boroughs.
 - **School level comes from the grades served.** The DOE's own school-type labels often disagreed with the grades listed (for example, "Elementary" for a school serving K–8), so each school's level (Elementary School, Middle School, Elementary & Middle School, and so on) is worked out from its grades instead. That way the level and grade range in the panel always agree.
 - **Success Academy Charter School – Bed-Stuy 2 is shown in Queens.** Its name refers to Bedford-Stuyvesant, a Brooklyn neighborhood, and its DOE school code is a Brooklyn code. But its current address in the DOE data is 92-53 Springfield Boulevard in Queens Village, Queens, and the ZIP code, tax lot, and neighborhood fields all agree. The map shows the school where its building is.
 - **Special education isn't shown yet.** The DOE grade lists include an "SE" code for some schools. Its exact meaning needs to be confirmed, and showing it on only some schools could wrongly suggest the others don't serve students with disabilities (all NYC public schools must). It's kept in the cleaned data but left off the map for now.
-- **Some names were tidied up.** For example, extra spaces were removed, and roman numerals typed with a lowercase L ("lV") were fixed to "IV".
 
 ## Ideas for future versions
 
 - **More school details in the panel**, such as principal name, enrollment, and contact information.
-- **Nearest public transportation**, such as the closest subway lines and stations.
-- **Special education information**, once the meaning of the DOE's "SE" code is confirmed with families and the wording is settled.
+- **Nearest public transportation**, such as the closest subway lines, bus routes and stations/stops.
+- **Special education information**, to be added to panels and filters once the precise meaning of the DOE's "SE" code is confirmed and the wording is settled.
 
 ## Updating the data
 
